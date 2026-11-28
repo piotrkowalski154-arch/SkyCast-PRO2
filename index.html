@@ -1683,29 +1683,29 @@ if (alertIMGW && alertIMGW.trim() !== "") {
   const widget = document.getElementById('thesisWidget');
 if (widget) widget.style.display = 'block';
 
- // --- ETAP 1: ZJAWISKA ATMOSFERYCZNE (weatherObj.id) ---
-
-    let mysl = "⚡ Pioruny na przełomie listopada i grudnia?! Stare przysłowie mówi: 'Grzmot w listopadzie – koniec srogiej zimie kładzie', więc Matka Natura właśnie zresetowała nam serwer! Zrób gorącą herbatę z imbirem i nie wychodź z bazy, bo piorun w puchówce to jawny błąd w symulacji! ⛈️🍵";
+ ATMOSFERYCZNE (weatherObj.id) ---
+if (weatherObj.id >= 200 && weatherObj.id <= 232) {
+    mysl = "⚡ Pioruny na przełomie listopada i grudnia?! Stare przysłowie mówi: 'Grzmot w listopadzie – koniec srogiej zimie kładzie', więc Matka Natura właśnie zresetowała nam serwer! Zrób gorącą herbatę z imbirem i nie wychodź z bazy, bo piorun w puchówce to jawny błąd w symulacji! ⛈️🍵";
     cardBg = "linear-gradient(135deg, rgba(124, 58, 237, 0.5), rgba(76, 29, 149, 0.7))";
     textColor = "#ffffff"; 
     titleColor = "#c084fc";
 } else if (weatherObj.id >= 500 && weatherObj.id <= 531) {
-    mysl = "🌧️ 'Katarzyna po wodzie, Boże Narodzenie po lodzie' – a póki co leje nam się na głowy zimny listopadowy prysznic! Błoto po kostki, wycieraczki nie nadążają, więc wskakuj pod koc, zamawiaj gorącą pizzę i olej ten mokry teatr! 🌧️🍕🛋️";
+    mysl = "🌧️ 'Katarzyna po wodzie, Boże Narodzenie po lodzie' – a póki co leje nam się na głowy zimny listopadowy prysznic! Błoto po kostki, parasole wywija na lewą stronę, więc wskakuj pod koc, zamawiaj gorącą pizzę i olej ten mokry teatr! 🌧️🍕🛋️";
     cardBg = "linear-gradient(135deg, rgba(59, 130, 246, 0.5), rgba(29, 78, 216, 0.7))";
     textColor = "#ffffff"; 
     titleColor = "#60a5fa";
 } else if (weatherObj.id >= 600 && weatherObj.id <= 622) {
-    mysl = "❄️ 'Gdy na Andrzeja śnieg i mróz, to zima będzie jak wóz' – i właśnie wjechała na pełnej! Drogowcy znowu w szoku, jakby biały puch pod koniec listopada był lądowaniem UFO, a na podjazdach tańczą nawet terenówki! Odśnieżamy, czy zapadamy w sen zimowy? ⛄🚗";
+    mysl = "❄️ 'Gdy na Andrzeja śnieg i mróz, to zima będzie jak wóz' – i właśnie wjechała na pełnej! Drogowcy znowu w szoku, jakby biały puch na koniec listopada był atakiem kosmitów, a kolejki do wulkanizacji widać już z kosmosu! Odśnieżamy, czy zapadamy w sen zimowy? ⛄🚗";
     cardBg = "linear-gradient(135deg, rgba(224, 242, 254, 0.7), rgba(125, 211, 252, 0.8))";
     textColor = "#0f172a"; 
     titleColor = "#0284c7";
 } else if (weatherObj.id === 800 && isNight) {
-    mysl = "🌙 Czyste, gwiaździste niebo na koniec listopada! Przysłowie ostrzega: 'Gdy w listopadzie woda się ścina, to w styczniu mróz trzyma' – więc rano szyby w aucie będą twarde jak diament! Wskakuj w grube skarpety i szykuj skrobaczkę na poranny start! 🌌🥶✨";
+    mysl = "🌙 Czyste niebo na finisz listopada! Przysłowie ostrzega: 'Gdy w listopadzie woda się ścina, to w styczniu mróz trzyma' – więc rano szyby w aucie będą twarde jak diament! Wskakuj w grube skarpety i szykuj skrobaczkę na jutro! 🌌🥶✨";
     cardBg = "linear-gradient(135deg, rgba(15, 23, 42, 0.7), rgba(2, 6, 23, 0.9))";
     textColor = "#ffffff"; 
     titleColor = "#38bdf8";
 } else if (weatherObj.id === 800 && !isNight) {
-    mysl = "☀️ Słońce na finisz listopada?! Rób zdjęcie, bo stare przysłowie straszy: 'W listopadzie słońce – w marcu mróz do końca'! Łap tę darmową witaminę D, zanim o piętnastej znowu wyłączą światło nad miastem! 🍂😎🚶‍♂️";
+    mysl = "☀️ Słońce na przełomie listopada i grudnia?! Rób zdjęcie, bo stare przysłowie straszy: 'W listopadzie słońce – w marcu mróz do końca'! Łap tę darmową witaminę D, zanim o piętnastej znowu wyłączą światło! 🍂😎🚶‍♂️";
     cardBg = "linear-gradient(135deg, rgba(253, 224, 71, 0.6), rgba(234, 179, 8, 0.7))";
     textColor = "#1e293b"; 
     titleColor = "#0f172a";
@@ -1718,9 +1718,9 @@ if (widget) widget.style.display = 'block';
     titleColor = "#fca5a5";
 } else if (t >= 20 && t <= 30) {
     let timeGreeting = isNight 
-        ? "Tropikalny wieczór na koniec listopada – przysłowia o kożuchu na Andrzeja płaczą w kącie, a grzejniki idą w odstawkę!" 
+        ? "Tropikalny wieczór na finisz listopada – przysłowia o kożuchu na Andrzeja płaczą w kącie, a grzejniki idą w odstawkę!" 
         : "Dwadzieścia stopni przed grudniem?! Matka Natura pomyliła kartki w kalendarzu – spacer w samej bluzie obowiązkowy!";
-    mysl = `😎 Pełen luksus! ${timeGreeting} Taki finisz jesieni to czysta groteska, ale biorę w ciemno! 🍂☀️`;
+    mysl = `😎 Pełen luksus! ${timeGreeting} Taki przełom miesięcy to czysta groteska, ale biorę w ciemno! 🍂☀️`;
     cardBg = isNight ? "rgba(15, 23, 42, 0.65)" : "rgba(255, 255, 255, 0.3)"; 
     textColor = isNight ? "#e2e8f0" : "#0f172a";
     titleColor = isNight ? "#38bdf8" : "#0284c7";
@@ -1734,32 +1734,33 @@ if (widget) widget.style.display = 'block';
     titleColor = isNight ? "#38bdf8" : "#0284c7";
 } else if (t >= 5 && t < 10) {
     let timeGreeting = isNight 
-        ? "Zimny wieczór na koniec listopada – słońce dawno pod pierzyną, a 'grudzień ziemię grudzi dla zwierząt i ludzi' już puka do drzwi!" 
+        ? "Zimny wieczór na koniec listopada – w sadzie goło, słońce dawno pod pierzyną, a 'grudzień ziemię grudzi dla zwierząt i ludzi' już puka do drzwi!" 
         : "Typowy ziąb przed grudniem! 'W listopadzie goło w sadzie', a wiatr hula po kościach i szczypie w uszy bez litości.";
     mysl = `🧣 ${timeGreeting} Owijaj szalikiem szyję po same oczy, bierz kawę na wynos i nie daj się aurze! ☕🧤`;
     cardBg = isNight ? "rgba(15, 23, 42, 0.75)" : "rgba(226, 232, 240, 0.35)";
     textColor = isNight ? "#e2e8f0" : "#0f172a";
     titleColor = isNight ? "#fbbf24" : "#b45309";
 } else if (t >= 1 && t < 5) {
-    mysl = "🥶 Listopadowa lodówka otwarta na oścież! Przysłowie nie kłamie: 'Na świętego Andrzeja trza kożucha dobrodzieja' – wieje takim chłodem, że nawet jeże zakopują się dwa metry pod ziemią i udają, że ich nie ma. Ubieraj się na cebulę i nie wychodź bez termosu! 🦔🧅☕";
+    mysl = "🥶 Chłodna lodówka otwarta na oścież! Przysłowie mówi wprost: 'Na świętego Andrzeja trza kożucha dobrodzieja' – wieje takim ziąbem, że nawet jeże zakopują się dwa metry pod ziemią i udają, że ich nie ma. Ubieraj się na cebulę i nie wychodź bez termosu! 🦔🧅☕";
     cardBg = "linear-gradient(135deg, rgba(14, 116, 144, 0.5), rgba(15, 23, 42, 0.85))";
     textColor = "#ffffff"; 
     titleColor = "#67e8f9";
 } else if (t > -11 && t < 1) {
     let frostGreeting = isNight 
         ? "Słupek rtęci leci poniżej zera! 'Grudzień ziemię grudzi', a na mostach wyrasta czarny lód – rano skrobaczka w dłoń!" 
-        : "Zimowy ziąb szczypie w nos! 'Na świętego Andrzeja trza kożucha dobrodzieja' – ziemia zamarznięta na kość i widać własny oddech.";
+        : "Zimowy ziąb szczypie w nos! 'Na świętego Andrzeja trza kożucha dobrodzieja' – ziemia zamarznięta na kość, widać własny oddech.";
     mysl = `❄️ ${frostGreeting} Odkręcaj kaloryfer na maksa, gorąca herbata i pełna ostrożność za kółkiem! 🚗🧊🥶`;
     cardBg = "linear-gradient(135deg, rgba(30, 58, 138, 0.7), rgba(15, 23, 42, 0.9))";
     textColor = "#ffffff"; 
     titleColor = "#38bdf8";
 } else if (t <= -11) {
-    mysl = "🥶 Arktyczny mróz poniżej -11°C! Stare przysłowie ostrzega: 'Gdy w listopadzie woda się ścina, to w styczniu mróz trzyma' – to u nas właśnie zamarzł nawet płyn do spryskiwaczy! Odpalaj grzejniki na pełną parę, barykaduj się pod kołdrą i chroń akumulator! 🧊❄️🛌";
+    mysl = "🥶 Arktyczny mróz poniżej -11°C! Przysłowie ostrzega: 'Gdy w listopadzie woda się ścina, to w styczniu mróz trzyma' – to u nas właśnie zamarzł nawet płyn do spryskiwaczy! Odpalaj grzejniki na pełną parę, barykaduj się pod kołdrą i chroń akumulator! 🧊❄️🛌";
     cardBg = "linear-gradient(135deg, rgba(15, 23, 42, 0.95), rgba(2, 6, 23, 0.98))";
     textColor = "#ffffff"; 
     titleColor = "#a5f3fc";
-}
-  
+           }
+
+     
   
   // --- 7. APLIKACJA STYLÓW I TEKSTU DO ELEMENTÓW STRONY ---
   if (widget) {
