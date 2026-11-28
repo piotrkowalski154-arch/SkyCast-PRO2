@@ -1683,89 +1683,83 @@ if (alertIMGW && alertIMGW.trim() !== "") {
   const widget = document.getElementById('thesisWidget');
 if (widget) widget.style.display = 'block';
 
-let mysl = "Druga połowa listopada wjechała na pełnej: w sadzie goło, słońce chowa się pod pierzynę przed Katarzyną, a o szesnastej zapada egipska ciemność! Łap gorącą kawę i nie daj się listopadowej słocie! 🍂☕";
-let cardBg = isNight ? "rgba(15, 23, 42, 0.7)" : "rgba(255, 255, 255, 0.25)"; 
-let textColor = isNight ? "#e2e8f0" : "#0f172a"; 
-let titleColor = isNight ? "#38bdf8" : "#0284c7";
-
-const t = currentData.main.temp;
-
-// --- ETAP 1: ZJAWISKA ATMOSFERYCZNE (weatherObj.id) ---
+ // --- ETAP 1: ZJAWISKA ATMOSFERYCZNE (weatherObj.id) ---
 if (weatherObj.id >= 200 && weatherObj.id <= 232) {
-    mysl = "⚡ Pioruny po 14 listopada?! Przysłowie mówi: 'Gdy w listopadzie grzmi, rolnik dobrze śni' – więc rolnicy śpijcie spokojnie, a reszta niech nie wychodzi z bazy, bo piorun w szaliku to jawny błąd w symulacji! Zrób herbatę z imbirem i przeczekaj ten cyrk! ⛈️🍵";
+    mysl = "⚡ Pioruny na przełomie listopada i grudnia?! Stare przysłowie mówi: 'Grzmot w listopadzie – koniec srogiej zimie kładzie', więc Matka Natura właśnie zresetowała nam serwer! Zrób gorącą herbatę z imbirem i nie wychodź z bazy, bo piorun w puchówce to jawny błąd w symulacji! ⛈️🍵";
     cardBg = "linear-gradient(135deg, rgba(124, 58, 237, 0.5), rgba(76, 29, 149, 0.7))";
     textColor = "#ffffff"; 
     titleColor = "#c084fc";
 } else if (weatherObj.id >= 500 && weatherObj.id <= 531) {
-    mysl = "🌧️ 'Na świętego Leopolda bywa zima albo słota' – i dokładnie ta słota leje nam się teraz na głowy! Błoto po kostki, parasole wywija na lewą stronę, więc wskakuj pod koc, zamawiaj gorącą pizzę i olej ten mokry teatr! 🌧️🍕🛋️";
+    mysl = "🌧️ 'Katarzyna po wodzie, Boże Narodzenie po lodzie' – a póki co leje nam się na głowy zimny listopadowy prysznic! Błoto po kostki, wycieraczki nie nadążają, więc wskakuj pod koc, zamawiaj gorącą pizzę i olej ten mokry teatr! 🌧️🍕🛋️";
     cardBg = "linear-gradient(135deg, rgba(59, 130, 246, 0.5), rgba(29, 78, 216, 0.7))";
     textColor = "#ffffff"; 
     titleColor = "#60a5fa";
 } else if (weatherObj.id >= 600 && weatherObj.id <= 622) {
-    mysl = "❄️ 'Święta Elżbieta śniegiem zamiecie' – i pozamiatała! Drogowcy znowu w szoku, jakby śnieg w połowie listopada był atakiem kosmitów, a kolejki do wulkanizacji widać już z kosmosu! Odśnieżamy, czy zapadamy w sen zimowy? ⛄🚗";
+    mysl = "❄️ 'Gdy na Andrzeja śnieg i mróz, to zima będzie jak wóz' – i właśnie wjechała na pełnej! Drogowcy znowu w szoku, jakby biały puch pod koniec listopada był lądowaniem UFO, a na podjazdach tańczą nawet terenówki! Odśnieżamy, czy zapadamy w sen zimowy? ⛄🚗";
     cardBg = "linear-gradient(135deg, rgba(224, 242, 254, 0.7), rgba(125, 211, 252, 0.8))";
     textColor = "#0f172a"; 
     titleColor = "#0284c7";
 } else if (weatherObj.id === 800 && isNight) {
-    mysl = "🌙 Czyste niebo po 14 listopada! Przysłowie ostrzega: 'Gdy w listopadzie woda się ścina, to w styczniu mróz trzyma' – więc rano szyby w aucie będą twarde jak diament! Wskakuj w grube skarpety i szykuj skrobaczkę na jutro! 🌌🥶✨";
+    mysl = "🌙 Czyste, gwiaździste niebo na koniec listopada! Przysłowie ostrzega: 'Gdy w listopadzie woda się ścina, to w styczniu mróz trzyma' – więc rano szyby w aucie będą twarde jak diament! Wskakuj w grube skarpety i szykuj skrobaczkę na poranny start! 🌌🥶✨";
     cardBg = "linear-gradient(135deg, rgba(15, 23, 42, 0.7), rgba(2, 6, 23, 0.9))";
     textColor = "#ffffff"; 
     titleColor = "#38bdf8";
 } else if (weatherObj.id === 800 && !isNight) {
-    mysl = "☀️ Słońce w drugiej połowie listopada?! Rób zdjęcie, bo stare przysłowie straszy: 'W listopadzie słońce – w marcu mróz do końca'! Łap tę darmową witaminę D, zanim o piętnastej znowu wyłączą światło! 🍂😎🚶‍♂️";
+    mysl = "☀️ Słońce na finisz listopada?! Rób zdjęcie, bo stare przysłowie straszy: 'W listopadzie słońce – w marcu mróz do końca'! Łap tę darmową witaminę D, zanim o piętnastej znowu wyłączą światło nad miastem! 🍂😎🚶‍♂️";
     cardBg = "linear-gradient(135deg, rgba(253, 224, 71, 0.6), rgba(234, 179, 8, 0.7))";
     textColor = "#1e293b"; 
     titleColor = "#0f172a";
 
 // --- ETAP 2: DRABINKA TEMPERATUR (currentData.main.temp) ---
 } else if (t > 30) {
-    mysl = "🔥 Halo, policja?! Ktoś podmienił drugą połowę listopada na Saharę! Jakie 'w listopadzie goło w sadzie', skoro termometr gotuje asfalt?! Zamiast pierzyny szukajmy basenu z lodem – Matrix ewidentnie się zawiesił! 🥵🧊🌴";
+    mysl = "🔥 Halo, policja?! Ktoś podmienił Andrzejki na Saharę! Jakie 'na świętego Andrzeja trza kożucha dobrodzieja', skoro termometr gotuje asfalt?! Zamiast pierzyny szukajmy basenu z lodem – Matrix ewidentnie się zawiesił! 🥵🧊🌴";
     cardBg = "linear-gradient(135deg, rgba(239, 68, 68, 0.5), rgba(185, 28, 28, 0.7))";
     textColor = "#ffffff"; 
     titleColor = "#fca5a5";
 } else if (t >= 20 && t <= 30) {
     let timeGreeting = isNight 
-        ? "Tropikalny wieczór po 14 listopada – przysłowia o zimie płaczą w kącie, a grzejniki idą w odstawkę!" 
-        : "Dwadzieścia stopni w drugiej połowie listopada?! Matka Natura pomyliła kartki w kalendarzu – spacer w samej bluzie obowiązkowy!";
-    mysl = `😎 Pełen luksus! ${timeGreeting} Taki listopad to czysta groteska, ale biorę w ciemno! 🍂☀️`;
+        ? "Tropikalny wieczór na koniec listopada – przysłowia o kożuchu na Andrzeja płaczą w kącie, a grzejniki idą w odstawkę!" 
+        : "Dwadzieścia stopni przed grudniem?! Matka Natura pomyliła kartki w kalendarzu – spacer w samej bluzie obowiązkowy!";
+    mysl = `😎 Pełen luksus! ${timeGreeting} Taki finisz jesieni to czysta groteska, ale biorę w ciemno! 🍂☀️`;
     cardBg = isNight ? "rgba(15, 23, 42, 0.65)" : "rgba(255, 255, 255, 0.3)"; 
     textColor = isNight ? "#e2e8f0" : "#0f172a";
     titleColor = isNight ? "#38bdf8" : "#0284c7";
 } else if (t >= 10 && t < 20) {
     let timeGreeting = isNight 
-        ? "Spokojny, łagodny wieczór po 14 listopada. Zima niby zbliża się o jedną milę na Cecylię, ale dzisiaj króluje herbata z imbirem i reset w azylu." 
-        : "Całkiem znośny ten listopad po czternastym! Przysłowie mówi 'jaki listopad, taki marzec', więc oby tak dalej – chociaż kurtka obowiązkowa.";
-    mysl = `🍂 ${timeGreeting} Odliczamy dni do Andrzejek i trzymamy tempo! 🥐☕`;
+        ? "Spokojny, łagodny wieczór przed grudniem. Staropolski kalendarz mówi 'jaki listopad, taki marzec', więc dzisiaj króluje herbata z imbirem i reset w azylu." 
+        : "Całkiem znośny ten finisz listopada! Przysłowie mówi 'w listopadzie mróz – szykuj na marzec wóz', a u nas na razie wiosna na kredyt – chociaż kurtka obowiązkowa.";
+    mysl = `🍂 ${timeGreeting} Odliczamy dni do grudnia i trzymamy tempo! 🥐☕`;
     cardBg = isNight ? "rgba(15, 23, 42, 0.7)" : "rgba(255, 255, 255, 0.25)";
     textColor = isNight ? "#e2e8f0" : "#0f172a";
     titleColor = isNight ? "#38bdf8" : "#0284c7";
 } else if (t >= 5 && t < 10) {
     let timeGreeting = isNight 
-        ? "Zimny wieczór w drugiej połowie listopada – w sadzie goło, słońce dawno pod pierzyną, a rano czekają parujące szyby!" 
-        : "Typowy ziąb po 14 listopada! 'W listopadzie goło w sadzie', a wiatr hula po kościach i szczypie w uszy bez litości.";
-    mysl = `🧣 ${timeGreeting} Owijaj szalikiem szyję po same oczy, bierz kawę na wynos i nie daj się listopadowi! ☕🧤`;
+        ? "Zimny wieczór na koniec listopada – słońce dawno pod pierzyną, a 'grudzień ziemię grudzi dla zwierząt i ludzi' już puka do drzwi!" 
+        : "Typowy ziąb przed grudniem! 'W listopadzie goło w sadzie', a wiatr hula po kościach i szczypie w uszy bez litości.";
+    mysl = `🧣 ${timeGreeting} Owijaj szalikiem szyję po same oczy, bierz kawę na wynos i nie daj się aurze! ☕🧤`;
     cardBg = isNight ? "rgba(15, 23, 42, 0.75)" : "rgba(226, 232, 240, 0.35)";
     textColor = isNight ? "#e2e8f0" : "#0f172a";
     titleColor = isNight ? "#fbbf24" : "#b45309";
 } else if (t >= 1 && t < 5) {
-    mysl = "🥶 Listopadowa lodówka otwarta na oścież! Na Leopolda i Elżbietę wieje takim chłodem, że nawet jeże zakopują się dwa metry pod ziemią i udają, że ich nie ma. Ubieraj się na cebulę i nie wychodź bez termosu! 🦔🧅☕";
+    mysl = "🥶 Listopadowa lodówka otwarta na oścież! Przysłowie nie kłamie: 'Na świętego Andrzeja trza kożucha dobrodzieja' – wieje takim chłodem, że nawet jeże zakopują się dwa metry pod ziemią i udają, że ich nie ma. Ubieraj się na cebulę i nie wychodź bez termosu! 🦔🧅☕";
     cardBg = "linear-gradient(135deg, rgba(14, 116, 144, 0.5), rgba(15, 23, 42, 0.85))";
     textColor = "#ffffff"; 
     titleColor = "#67e8f9";
 } else if (t > -11 && t < 1) {
     let frostGreeting = isNight 
-        ? "Słupek rtęci leci poniżej zera! Na Cecylię przybywa zimy o milę, a na mostach wyrasta czarny lód – rano skrobaczka w dłoń!" 
-        : "Zimowy ziąb szczypie w nos! Ziemia zamarznięta na kość, widać własny oddech – druga połowa listopada pokazuje ostre kły.";
+        ? "Słupek rtęci leci poniżej zera! 'Grudzień ziemię grudzi', a na mostach wyrasta czarny lód – rano skrobaczka w dłoń!" 
+        : "Zimowy ziąb szczypie w nos! 'Na świętego Andrzeja trza kożucha dobrodzieja' – ziemia zamarznięta na kość i widać własny oddech.";
     mysl = `❄️ ${frostGreeting} Odkręcaj kaloryfer na maksa, gorąca herbata i pełna ostrożność za kółkiem! 🚗🧊🥶`;
     cardBg = "linear-gradient(135deg, rgba(30, 58, 138, 0.7), rgba(15, 23, 42, 0.9))";
     textColor = "#ffffff"; 
     titleColor = "#38bdf8";
 } else if (t <= -11) {
-    mysl = "🥶 Arktyczny mróz poniżej -11°C! Przysłowie ostrzega: 'Gdy w listopadzie woda się ścina, to w styczniu mróz trzyma' – to u nas właśnie zamarzł nawet płyn do spryskiwaczy! Odpalaj grzejniki na pełną parę, barykaduj się pod kołdrą i chroń akumulator! 🧊❄️🛌";
+    mysl = "🥶 Arktyczny mróz poniżej -11°C! Stare przysłowie ostrzega: 'Gdy w listopadzie woda się ścina, to w styczniu mróz trzyma' – to u nas właśnie zamarzł nawet płyn do spryskiwaczy! Odpalaj grzejniki na pełną parę, barykaduj się pod kołdrą i chroń akumulator! 🧊❄️🛌";
     cardBg = "linear-gradient(135deg, rgba(15, 23, 42, 0.95), rgba(2, 6, 23, 0.98))";
     textColor = "#ffffff"; 
     titleColor = "#a5f3fc";
 }
+  
   
   // --- 7. APLIKACJA STYLÓW I TEKSTU DO ELEMENTÓW STRONY ---
   if (widget) {
@@ -2093,7 +2087,59 @@ setInterval(uruchomZlotySkaner, 3 * 60 * 60 * 1000);
   
 
  
-
+function startReports() {
+    return {
+        "-0seed11": {
+            loc: "Polska - Krajowy Alert Meteo",
+            msg: "28.11, 23:48 ❄️ OGÓLNOPOLSKI ALERT METEO: Wchodzi skandynawski wyż i arktyczny mróz – w nocy spadek do -8°C / -12°C (w dolinach na południu do -14°C)! Wilgotny asfalt po piątkowych opadach zamarza na kamień. Na mostach S7, estakadach A4 i wiaduktach A1 robi się zdradliwa szklanka – noga z gazu!",
+            likes: 2418,
+            ts: 11
+        },
+        "-0seed10": {
+            loc: "Woj. małopolskie",
+            msg: "28.11, 23:48 🧊 SZKLANKA I MRÓZ W MAŁOPOLSCE: Na A4 (Balice – Bieżanów, zwężenia przy Węźle Skawina) oraz na Zakopiance (DK7 Mogilany – Libertów i w stronę Podhala) miejscami ubity śnieg i czarny lód przy -8°C. W Krakowie na Alejach Trzech Wieszczów oraz na DK94 (Olkusz – Modlniczka) ślisko na zjazdach i w rejonie wykopu tunelu.",
+            likes: 2190,
+            ts: 10
+        },
+        "-0seed9": {
+            loc: "Woj. śląskie",
+            msg: "28.11, 23:48 ⚠️ ŚLĄSK NA MINUSIE: Na A4 (Gliwice Sośnica – Katowice Murckowska – PPO Brzęczkowice) oraz na DTŚ i DK81 (Mikołów – Tychy) nawierzchnia czarna, ale mocno wychłodzona – w koleinach i na łącznicach zamarznięta pośniegowa wilgoć. W Beskidach leży 25–40 cm śniegu, na podjazdach ślisko!",
+            likes: 1874,
+            ts: 9
+        },
+        "-0seed8": {
+            loc: "Woj. mazowieckie",
+            msg: "28.11, 23:48 🥶 NOCNY MRÓZ W CENTRUM: Na warszawskiej S8 (Konotopa – Most Grota-Roweckiego – Marki) oraz na S2 i wylotach S7 ruch płynny, ale przy -7°C tworzą się lokalne zamglenia i szadź na ekranach oraz wiaduktach. Na A2 w kierunku Łodzi miejscami ślisko na pasach wyprzedzania.",
+            likes: 1432,
+            ts: 8
+        },
+        "-0seed7": {
+            loc: "Woj. dolnośląskie / opolskie",
+            msg: "28.11, 23:48 🚛 TRASA A4 POD WYŻEM: Między Węzłem Bielany Wrocławskie a Opolem Zachód jezdnia w większości sucha i przejezdna, ale przy -6°C na mostach nad Odrą oraz na zjazdach z A4 pojawia się szron. W Sudetach i na DK8 w stronę Kłodzka zalega ubity śnieg – pilnujcie odstępu!",
+            likes: 1589,
+            ts: 7
+        },
+        "-0seed6": {
+            loc: "Woj. łódzkie / pomorskie",
+            msg: "28.11, 23:48 ⚡ BURSZTYNOWA W NOCY: Na A1 od Piotrkowa Trybunalskiego i Tuszyna aż po bramki PPO Rusocin bez opadów, ale przy ujemnej temperaturze lokalne zamglenia tną widoczność w obniżeniach terenu. Na północy odczuwalny chłód i boczne podmuchy na odsłoniętych odcinkach.",
+            likes: 982,
+            ts: 6
+        },
+        "-0seed5": {
+            loc: "Woj. podkarpackie",
+            msg: "28.11, 23:48 🏔️ ZAWIEJE I ŚNIEG NA POŁUDNIOWYM WSCHODZIE: Na A4 w rejonie Rzeszowa nawierzchnia mokra i zamarzająca przy -9°C. W Bieszczadach oraz na DK19 i DK28 wiatr w porywach do 65 km/h nawiewa śnieg z pól na jezdnię – warunki lokalnie bardzo trudne!",
+            likes: 1965,
+            ts: 5
+        },
+        "-0seed4": {
+            loc: "SkyCast Radio - Kanał Ogólnopolski",
+            msg: "28.11, 23:48 📻 KOMUNIKAT SKYCAST PRO: Mobilki z puszek i dużych zestawów, w nocy wchodzi arktyczny mróz do -12°C i wilgoć na asfalcie zamienia się w lodowisko! Sprawdźcie płyn do spryskiwaczy, trzymajcie odstęp na mostach i klikajcie w apce każdą nową szklankę na słupkach. Szerokości i przyczepności!",
+            likes: 2491,
+            ts: 4
+        }
+    };
+}
+  
             
 
             
