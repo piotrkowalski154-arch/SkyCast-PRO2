@@ -1157,23 +1157,24 @@ box-sizing: border-box;
 margin: 0; 
 `; 
 
-const TYTUL_WEEKEND = 'RAPORT METEO SKYCAST: WYŻOWA BLOKADA I ARKTYCZNY MRÓZ NA FINISZ LISTOPADA (28.11 – 30.11) ❄️🚨';
-const GODZINA_WEEKEND = '23:42';
+const TYTUL_WEEKEND = 'RAPORT METEO SKYCAST: SIARCZYSTY MRÓZ NA PRZEŁOMIE MIESIĘCY I MARZNĄCE MGŁY (30.11 – 02.12) ❄️🚨';
+const GODZINA_WEEKEND = '07:49';
 
-const tresc = 'Siemanko, kierowcy i załoga! 📡 Czas na świeży meldunek drogowy i pogodowy dla Krakowa oraz całej Polski na dni 28–30 listopada. Piątkowe śnieżyce na południu powoli wygasają, bo nad kraj wchodzi potężny wyż, ale uwaga – ściąga on ze sobą arktyczny mróz! W nocy temperatura poleci ostro na łeb, a wilgotny asfalt zamieni się w lodowisko. Trzymajcie się mocno kierownicy! 🧊❄️\n\n' +
-'🗺️ SZCZEGÓŁOWA PROGNOZA DLA KRAKOWA (28 – 30 LISTOPADA)\n\n' +
-'🌥️ SOBOTA (28 LISTOPADA) – WYGASANIE OPADÓW I ZIMNY WIATR:\n' +
-'• Kraków: W dzień temperatura utrzyma się w okolicach -2°C do 0°C (odczuwalnie nawet -11°C przy wietrze z północnego wschodu do 20 km/h, w porywach do 35 km/h!). Opady śniegu będą zanikać, ale utrzyma się duże zachmurzenie i lokalne zamglenia. W nocy mróz ściśnie do -8°C! 🥶\n\n' +
-'☀️ NIEDZIELA (29 LISTOPADA) – SŁOŃCE I SIARCZYSTY MRÓZ:\n' +
-'• Kraków: Całodobowy mróz! W dzień zza chmur wyjrzy słońce, ale na termometrach maksymalnie -4°C, a wiatr ze wschodu w porywach do 37 km/h spotęguje uczucie zimna. W nocy bezchmurne niebo i potężny spadek temperatury do nawet -12°C! ❄️\n\n' +
-'🌫️ PONIEDZIAŁEK (30 LISTOPADA) – MROŹNE ZAMGLENIA NA KONIEC MIESIĄCA:\n' +
-'• Kraków: Listopad zamkniemy mroźną i pochmurną aurą – w dzień około -4°C, w nocy w okolicach -11°C. Wiatr osłabnie (ok. 6–7 km/h), ale przy 96% wilgotności pojawią się gęste zamglenia i szadź. 🌫️\n\n' +
-'⚠️ WAŻNE WSKAZÓWKI SKYCAST DLA KIEROWCÓW (POLSKA) 🚗:\n' +
-'1. Szklanka na południu i w centrum 🧊: Po piątkowych opadach śniegu i marznącej mżawki na A4, Zakopiance (S7) oraz drogach lokalnych Małopolski i Śląska zalega ubity śnieg i lód. W nocy przy spadkach do -12°C / -14°C na południu i w rejonach podgórskich woda na asfalcie zamarznie na kamień!\n' +
-'2. Zawieje w Bieszczadach i śnieg w górach 🏔️: W sobotę w Bieszczadach porywy wiatru do 65 km/h będą powodować zawieje i zamiecie śnieżne. W Karpatach i Sudetach leży już 25–40 cm świeżego śniegu – bez łańcuchów i dobrych zimówek ani rusz.\n' +
-'3. Cała Polska pod wyżem (niedziela–poniedziałek) ☀️: W całym kraju przeważnie pogodnie i bez opadów, ale na minusie nawet w dzień (od -6°C na południowym wschodzie do 0°C na północnym zachodzie). Sprawdźcie płyn do spryskiwaczy i akumulatory przed porannym odpaleniem! 🔋🛑\n\n' +
+const tresc = 'Siemanko, kierowcy i załoga! 📡 Świeży skan satelitarny i komunikaty IMGW dla Krakowa oraz całej Polski na dni 30 listopada – 2 grudnia. Rozległy wyż znad wschodniej Europy zablokował fronty, ale ściągnął nad południe kraju arktyczny chłód. Poranek w Krakowie przywitał nas temperaturą -12°C, a w kolejnych dniach mróz jeszcze dokręci śrubę! 🧊❄️\n\n' +
+'🗺️ SZCZEGÓŁOWA PROGNOZA DLA KRAKOWA (30 LISTOPADA – 2 GRUDNIA)\n\n' +
+'🌥️ PONIEDZIAŁEK (30 LISTOPADA – ANDRZEJKI) – MRÓZ OD RANA I ZIMNA NOC:\n' +
+'• Kraków: Po porannym mrozie -12°C w ciągu dnia duże zachmurzenie z przejaśnieniami, temperatura maksymalna tylko -3°C, wilgotność ok. 84–90%, słaby wiatr ze wschodu. Wschód słońca o 07:15, zachód już o 15:42. W nocy z poniedziałku na wtorek w Krakowie spadek do -12°C, a na południu Małopolski (m.in. Sądecczyzna i doliny karpackie) od -15°C do -17°C – obowiązują żółte ostrzeżenia IMGW przed silnym mrozem! 🥶\n\n' +
+'☀️ WTOREK (1 GRUDNIA – START METEOROLOGICZNEJ ZIMY) – SŁOŃCE I -14°C W NOCY:\n' +
+'• Kraków: Grudzień otwieramy czystym niebem i pełnym słońcem, ale mróz nie odpuszcza – w dzień maksymalnie -4°C, słaby wiatr z południowego zachodu. Po zmroku gwałtowne wypromieniowanie ciepła i spadek temperatury w Krakowie do -14°C! ❄️\n\n' +
+'🌤️ ŚRODA (2 GRUDNIA) – APOGEUM MROZU I SZADŹ:\n' +
+'• Kraków: Jeszcze zimniej! W dzień częściowe słońce i zaledwie -5°C, a w nocy termometry w Krakowie polecą aż do -16°C! Rano lokalne marznące mgły osadzające szadź. Dopiero w czwartek (03.12) od zachodu zacznie przebijać się lekkie ocieplenie (w Krakowie w okolicach 0°C). 🌫️🧊\n\n' +
+'⚠️ WAŻNE WSKAZÓWKI SKYCAST DLA KIEROWCÓW I TURYSTÓW (POLSKA) 🚗:\n' +
+'1. Gigantyczny kontrast między zachodem a południem 🌡️: Podczas gdy w Szczecinie, Zielonej Górze czy Poznaniu pojawia się lekka odwilż (+2°C do +3°C), w Małopolsce i na Górnym Śląsku trzyma całodobowy mróz (-3°C do -6°C w dzień, nocami do -15°C / -17°C w kotlinach górskich).\n' +
+'2. Marznące mgły, szadź i czarny lód 🧊: IMGW ostrzega w najbliższych dniach przed marznącymi mgłami oraz lokalnymi opadami marznącymi. Na A4, Zakopiance (S7), mostach, wiaduktach i odcinkach leśnych nawierzchnia jest zdradliwie śliska!\n' +
+'3. Tatry i góry – 2. stopień zagrożenia lawinowego 🏔️: TOPR ostrzega przed słabą warstwą w pokrywie śnieżnej powyżej 1800 m n.p.m. oraz oblodzeniem pod świeżym śniegiem. TPN przypomina też, aby nie wchodzić na zamarzające stawy – lód jest jeszcze zbyt cienki!\n\n' +
 '📻 SKYCAST PRO RADIO & SŁOWO OD TWÓRCY 🎧:\n' +
-'Tutaj Piotrek – twórca SkyCast PRO! 👨‍💻 Kiedy za oknem wjeżdża prawdziwy arktyczny mróz, pamiętajcie o bezpiecznym odstępie na trasie, a w kabinie odpalcie SkyCast Radio dla rozgrzewki. Szerokości i przyczepności na cały weekend! 🔥🎶';
+'Tutaj Piotrek – twórca SkyCast PRO! 👨‍💻 Przy -14°C i -16°C w nocy akumulatory dostają mocny wycisk, więc pilnujcie auta, trzymajcie bezpieczny odstęp na trasie, a w kabinie odpalcie SkyCast Radio dla rozgrzewki. Szerokości i przyczepności! 🔥🎶';
+  
   
   
   okienko.innerHTML = `
