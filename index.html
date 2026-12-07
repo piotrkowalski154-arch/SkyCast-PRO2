@@ -1165,21 +1165,31 @@ padding: 20px;
 box-sizing: border-box; 
 margin: 0; 
 `; 
-const TYTUL_WEEKEND = '❄️🌫️ RAPORT METEO SKYCAST: MRÓZ, MARZNĄCA MŻAWKA I CZARNY LÓD NA START TYGODNIA (07.12 – 09.12) 🚨🧊';
-const GODZINA_WEEKEND = '16:30';
-const tresc = '❄️ Siemanko, kierowcy i załoga! Wjeżdżamy w nowy grudniowy tydzień pod znakiem przenikliwego chłodu, wysokiej wilgoci i śliskich tras. Sprawdzamy sytuację w Krakowie i na drogach:\n\n' +
-  '🌡️ SZCZEGÓŁOWA PROGNOZA DLA KRAKOWA (7 – 9 GRUDNIA) ❄️\n\n' +
-  '🌫️ PONIEDZIAŁEK (7 GRUDNIA) PRZENIKLIWY CHŁÓD I WIECZORNA MGŁA:\n' +
-  '🧊 Kraków: Temperatura około -2°C (odczuwalna nawet -5°C) przy bardzo wysokiej wilgotności powyżej 90%. Po zmroku gęstniejąca mgła, lokalnie marznąca mżawka i szybkie zamarzanie wilgoci na jezdniach.\n\n' +
-  '☁️ WTOREK (8 GRUDNIA) POCHMURNO I ŚLISKO O PORANKU:\n' +
-  '🌨️ Kraków: Rano przymrozek w okolicach -3°C / -1°C i szron na szybach. W ciągu dnia duże zachmurzenie, temperatura wzrośnie maksymalnie do +1°C, możliwe słabe opady mżawki lub śniegu z deszczem.\n\n' +
-  '🌤️ ŚRODA (9 GRUDNIA) CHŁODNY PORANEK I LEKKA POPRAWA:\n' +
-  '❄️ Kraków: Poranek ponownie na minusie około -3°C z lokalnymi zamgleniami. W dzień więcej przejaśnień i około +1°C / +2°C, ale wieczorem temperatura znów szybko spadnie poniżej zera.\n\n' +
-  '🚨 WAŻNE WSKAZÓWKI SKYCAST DLA KIEROWCÓW (POLSKA):\n' +
-  '🧊 1. Zdradliwy czarny lód i marznąca mżawka: Przy ujemnej temperaturze i wilgotności ponad 90% na asfalcie tworzy się niewidoczna warstwa lodu – uważajcie szczególnie na A4, Zakopiance (S7), mostach i wiaduktach.\n' +
-  '🌫️ 2. Gęste mgły wieczorem i o świcie: W dolinach rzecznych oraz na południu i w centrum kraju widoczność może spadać poniżej 200 metrów – noga z gazu i światła mijania w pełnej gotowości.\n' +
-  '🏔️ 3. Górskie odcinki i trasy wyjazdowe: W rejonach podgórskich oraz na przełęczach lokalne oblodzenia, koleiny i zmienna przyczepność – zachowajcie bezpieczny odstęp.';
-  
+const TYTUL_WEEKEND = 'OGÓLNOPOLSKA PROGNOZA SKYCAST PRO: GRUDNIOWY CHŁÓD W CAŁYM KRAJU (08.12 – 10.12) ❄️';
+const GODZINA_WEEKEND = '19:40';
+
+const tresc = 'Siemanko, załoga w całej Polsce! 📡 Czas na świeży, ogólnopolski meldunek pogodowy na najbliższe trzy dni (8–10 grudnia) — od Bałtyku aż po Tatry! 🇵🇱❄️\n\n' +
+'🗺️ SZCZEGÓŁOWA PROGNOZA DLA POLSKI (8 – 10 GRUDNIA)\n\n' +
+'🌊 PÓŁNOC I WYBRZEŻE (Gdańsk, Trójmiasto, Pomorze, Mazury):\n' +
+'• Wtorek (08.12): Pochmurno i wilgotno (ok. 2–3°C w dzień, 0°C w nocy) ☁️, nad samym morzem rześki wiatr znad Bałtyku 🌬️.\n' +
+'• Środa (09.12): Przelotna mżawka i deszcz ze śniegiem (ok. 2°C w dzień, -1°C w nocy) 🌧️.\n' +
+'• Czwartek (10.12): Więcej przejaśnień zza chmur ⛅, chłodniej (ok. 1°C w dzień, -2°C w nocy) 🌡️.\n\n' +
+'🏙️ CENTRUM I WSCHÓD (Warszawa, Łódź, Lublin, Białystok):\n' +
+'• Wtorek (08.12): Duże zachmurzenie i gęste powietrze (ok. 0–1°C w dzień, -3°C w nocy) ☁️.\n' +
+'• Środa (09.12): Chłodny, pochmurny dzień (ok. 0°C w dzień, -3°C w nocy) z lokalnym prószeniem śniegu ❄️.\n' +
+'• Czwartek (10.12): Wyżowe przejaśnienia ⛅, ale rześko (ok. -1°C w dzień, do -4°C w nocy) 🥶.\n\n' +
+'🧭 ZACHÓD (Wrocław, Poznań, Szczecin):\n' +
+'• Wtorek (08.12): Najłagodniej w kraju (ok. 3–4°C w dzień, 0°C w nocy), przewaga chmur z chwilami słońca ⛅.\n' +
+'• Środa (09.12): Pochmurno z przelotną mżawką (ok. 2–3°C w dzień, -1°C w nocy) 🌧️.\n' +
+'• Czwartek (10.12): Pogodnie i rześko (ok. 1–2°C w dzień, -2°C w nocy) ☀️.\n\n' +
+'🏔️ POŁUDNIE I GÓRY (Kraków, Katowice, Podhale):\n' +
+'• Wtorek (08.12): Zimno i wilgotno (ok. 0–1°C w dzień, -3°C w nocy) ☁️, w górach lekki mróz i szron ❄️.\n' +
+'• Środa (09.12): Pochmurno (ok. 0°C w dzień, -3°C w nocy), lokalnie słabe opady śniegu 🌨️.\n' +
+'• Czwartek (10.12): Więcej słońca ☀️, ale surowy, zimowy chłód (ok. -1°C w dzień, do -5°C w nocy i na Podhalu) 🥶.\n\n' +
+'🧭 KRÓTKI KOMPAS BIOMETEO:\n' +
+'• Ciśnienie będzie powoli rosnąć w kierunku czwartku 📈 — mimo ujemnych temperatur w nocy, czwartkowe słońce wyraźnie poprawi nastrój w całym kraju! ☀️\n\n' +
+'📻 SKYCAST PRO RADIO - TWÓJ MUZYCZNY AZYL 🎧:\n' +
+'Zimno i ciemno za oknem? Zróbcie sobie gorącą herbatę ☕, odpalajcie głębokie bity w naszym radiu 🎶 i ładujcie baterie w ciepłym domu! 🏡';
   
   
   okienko.innerHTML = `
@@ -1698,76 +1708,76 @@ const t = currentData.main.temp;
 
 // --- ETAP 1: ZJAWISKA ATMOSFERYCZNE (weatherObj.id) ---
 if (weatherObj.id >= 200 && weatherObj.id <= 232) {
-    mysl = "⚡ Pioruny na przełomie listopada i grudnia?! Stare przysłowie mówi: 'Grzmot w listopadzie – koniec srogiej zimie kładzie', więc Matka Natura właśnie zresetowała nam serwer! Zrób gorącą herbatę z imbirem i nie wychodź z bazy, bo piorun w puchówce to jawny błąd w symulacji! ⛈️🍵";
+    mysl = "⚡ Pioruny w grudniu?! Stare przysłowie mówi: 'Gdy w grudniu grzmi, rok obfity się śni', ale Matka Natura ewidentnie wylała kawę na serwer! Zrób gorącą herbatę z imbirem i nie wychodź z bazy, bo piorun w zimowej puchówce to jawny błąd w symulacji! ⛈️🍵";
     cardBg = "linear-gradient(135deg, rgba(124, 58, 237, 0.5), rgba(76, 29, 149, 0.7))";
     textColor = "#ffffff";
     titleColor = "#c084fc";
 } else if (weatherObj.id >= 500 && weatherObj.id <= 531) {
-    mysl = "🌧️ 'Katarzyna po wodzie, Boże Narodzenie po lodzie' – a póki co leje nam się na głowy zimny listopadowy prysznic! Błoto po kostki, parasole wywija na lewą stronę, więc wskakuj pod koc, zamawiaj gorącą pizzę i olej ten mokry teatr! 🌧️🍕🛋️";
+    mysl = "🌧️ 'Barbara po lodzie, święta po wodzie' – a póki co leje nam się na głowy zimny, grudniowy prysznic! Błoto po kostki, Święty Mikołaj zgubił sanie w kałuży, więc wskakuj pod koc, rozpalaj piec na pizzę i olej ten mokry teatr! 🌧️🍕🛋️";
     cardBg = "linear-gradient(135deg, rgba(59, 130, 246, 0.5), rgba(29, 78, 216, 0.7))";
     textColor = "#ffffff";
     titleColor = "#60a5fa";
 } else if (weatherObj.id >= 600 && weatherObj.id <= 622) {
-    mysl = "❄️ 'Gdy na Andrzeja śnieg i mróz, to zima będzie jak wóz' – i właśnie wjechała na pełnej! Drogowcy znowu w szoku, jakby biały puch na koniec listopada był atakiem kosmitów, a kolejki do wulkanizacji widać już z kosmosu! Odśnieżamy, czy zapadamy w sen zimowy? ⛄🚗";
+    mysl = "❄️ 'Grudzień ziemię grudzi dla zwierząt i ludzi' – i właśnie wjechała biała inwazja na pełnej! Drogowcy znowu w szoku, jakby śnieg w grudniu był atakiem kosmitów, a kolejki do wulkanizacji widać z kosmosu! Odśnieżamy, czy zapadamy w sen zimowy aż do świąt? ⛄🚗";
     cardBg = "linear-gradient(135deg, rgba(224, 242, 254, 0.7), rgba(125, 211, 252, 0.8))";
     textColor = "#0f172a";
     titleColor = "#0284c7";
 } else if (weatherObj.id === 800 && isNight) {
-    mysl = "🌙 Czyste niebo na finisz listopada! Przysłowie ostrzega: 'Gdy w listopadzie woda się ścina, to w styczniu mróz trzyma' – więc rano szyby w aucie będą twarde jak diament! Wskakuj w grube skarpety i szykuj skrobaczkę na jutro! 🌌🥶✨";
+    mysl = "🌙 Czyste niebo w grudniową noc! Przysłowie ostrzega: 'Mroźny grudzień, dużo śniegu, żyzny roczek będzie w biegu' – więc rano szyby w aucie będą twarde jak diament! Wskakuj w grube skarpety i szykuj mocną skrobaczkę na rano! 🌌🥶✨";
     cardBg = "linear-gradient(135deg, rgba(15, 23, 42, 0.7), rgba(2, 6, 23, 0.9))";
     textColor = "#ffffff";
     titleColor = "#38bdf8";
 } else if (weatherObj.id === 800 && !isNight) {
-    mysl = "☀️ Słońce na przełomie listopada i grudnia?! Rób zdjęcie, bo stare przysłowie straszy: 'W listopadzie słońce – w marcu mróz do końca'! Łap tę darmową witaminę D, zanim o piętnastej znowu wyłączą światło! 🍂😎🚶‍♂️";
+    mysl = "☀️ Słońce w grudniu?! Rób zdjęcie, bo o piętnastej znowu wyłączą światło w całej Polsce! Łap tę darmową witaminę D, póki dają, i ciesz się rzadkim widokiem bezchmurnego nieba przed zbliżającymi się świętami! ❄️😎🚶‍♂️";
     cardBg = "linear-gradient(135deg, rgba(253, 224, 71, 0.6), rgba(234, 179, 8, 0.7))";
     textColor = "#1e293b";
     titleColor = "#0f172a";
 
 // --- ETAP 2: DRABINKA TEMPERATUR (currentData.main.temp) ---
 } else if (t > 30) {
-    mysl = "🔥 Halo, policja?! Ktoś podmienił Andrzejki na Saharę! Jakie 'na świętego Andrzeja trza kożucha dobrodzieja', skoro termometr gotuje asfalt?! Zamiast pierzyny szukajmy basenu z lodem – Matrix ewidentnie się zawiesił! 🥵🧊🌴";
+    mysl = "🔥 Halo, policja?! Ktoś podmienił grudzień na Saharę! Zamiast mrozu mamy piekarnik, jak przy wypieku focacci na 340 stopni! Szukajmy basenu z lodem – Matrix ewidentnie się zawiesił i wgrał nam lipiec przed świętami! 🥵🧊🌴";
     cardBg = "linear-gradient(135deg, rgba(239, 68, 68, 0.5), rgba(185, 28, 28, 0.7))";
     textColor = "#ffffff";
     titleColor = "#fca5a5";
 } else if (t >= 20 && t <= 30) {
     let timeGreeting = isNight
-        ? "Tropikalny wieczór na finisz listopada – przysłowia o kożuchu na Andrzeja płaczą w kącie, a grzejniki idą w odstawkę!"
-        : "Dwadzieścia stopni przed grudniem?! Matka Natura pomyliła kartki w kalendarzu – spacer w samej bluzie obowiązkowy!";
-    mysl = `😎 Pełen luksus! ${timeGreeting} Taki przełom miesięcy to czysta groteska, ale biorę w ciemno! 🍂☀️`;
+        ? "Tropikalny wieczór w grudniu – Mikołaj na bank zrzucił kożuch i pije drinki z palemką!"
+        : "Dwadzieścia stopni zimą?! Matka Natura pomyliła kartki w kalendarzu – grudzień w krótkim rękawku to czysta groteska!";
+    mysl = `😎 Pełen luksus! ${timeGreeting} Bierzemy w ciemno ten anomaliowy bonus! 🎄☀️`;
     cardBg = isNight ? "rgba(15, 23, 42, 0.65)" : "rgba(255, 255, 255, 0.3)";
     textColor = isNight ? "#e2e8f0" : "#0f172a";
     titleColor = isNight ? "#38bdf8" : "#0284c7";
 } else if (t >= 10 && t < 20) {
     let timeGreeting = isNight
-        ? "Spokojny, łagodny wieczór przed grudniem. Staropolski kalendarz mówi 'jaki listopad, taki marzec', więc dzisiaj króluje herbata z imbirem i reset w azylu."
-        : "Całkiem znośny ten finisz listopada! Przysłowie mówi 'w listopadzie mróz – szykuj na marzec wóz', a u nas na razie wiosna na kredyt – chociaż kurtka obowiązkowa.";
-    mysl = `🍂 ${timeGreeting} Odliczamy dni do grudnia i trzymamy tempo! 🥐☕`;
+        ? "Spokojny, łagodny wieczór. Zamiast grudniowych mrozów mamy jesienny chill – króluje herbata z imbirem i pełen reset w azylu."
+        : "Całkiem znośny ten grudzień! Zamiast śnieżyc mamy wiosnę na kredyt – chociaż kurtka na wieczór nadal obowiązkowa.";
+    mysl = `🍂 ${timeGreeting} Trzymamy tempo i nie dajemy się zwariować przedświątecznej gorączce! 🥐☕`;
     cardBg = isNight ? "rgba(15, 23, 42, 0.7)" : "rgba(255, 255, 255, 0.25)";
     textColor = isNight ? "#e2e8f0" : "#0f172a";
     titleColor = isNight ? "#38bdf8" : "#0284c7";
 } else if (t >= 5 && t < 10) {
     let timeGreeting = isNight
-        ? "Zimny wieczór na koniec listopada – w sadzie goło, słońce dawno pod pierzyną, a 'grudzień ziemię grudzi dla zwierząt i ludzi' już puka do drzwi!"
-        : "Typowy ziąb przed grudniem! 'W listopadzie goło w sadzie', a wiatr hula po kościach i szczypie w uszy bez litości.";
-    mysl = `🧣 ${timeGreeting} Owijaj szalikiem szyję po same oczy, bierz kawę na wynos i nie daj się aurze! ☕🧤`;
+        ? "Zimny, grudniowy wieczór – słońce dawno pod pierzyną, a wiatr powoli zaczyna hulać po ulicach!"
+        : "Typowy grudniowy ziąb! Wiatr hula po kościach i szczypie w uszy bez żadnej litości dla pieszych.";
+    mysl = `🧣 ${timeGreeting} Owijaj szalikiem szyję po same oczy, bierz kawę na wynos i trzymaj fason na rewirze! ☕🧤`;
     cardBg = isNight ? "rgba(15, 23, 42, 0.75)" : "rgba(226, 232, 240, 0.35)";
     textColor = isNight ? "#e2e8f0" : "#0f172a";
     titleColor = isNight ? "#fbbf24" : "#b45309";
 } else if (t >= 1 && t < 5) {
-    mysl = "🥶 Chłodna lodówka otwarta na oścież! Przysłowie mówi wprost: 'Na świętego Andrzeja trza kożucha dobrodzieja' – wieje takim ziąbem, że nawet jeże zakopują się dwa metry pod ziemią i udają, że ich nie ma. Ubieraj się na cebulę i nie wychodź bez termosu! 🦔🧅☕";
+    mysl = "🥶 Chłodna lodówka otwarta na oścież! 'Grudzień ziemię grudzi' – wieje takim ziąbem, że nawet jeże zakopują się dwa metry głębiej i udają, że ich nie ma. Ubieraj się na cebulę i nie wychodź bez termosu na grudniowy patrol! 🦔🧅☕";
     cardBg = "linear-gradient(135deg, rgba(14, 116, 144, 0.5), rgba(15, 23, 42, 0.85))";
     textColor = "#ffffff";
     titleColor = "#67e8f9";
 } else if (t > -11 && t < 1) {
     let frostGreeting = isNight
-        ? "Słupek rtęci leci poniżej zera! 'Grudzień ziemię grudzi', a na mostach wyrasta czarny lód – rano skrobaczka w dłoń!"
-        : "Zimowy ziąb szczypie w nos! 'Na świętego Andrzeja trza kożucha dobrodzieja' – ziemia zamarznięta na kość, widać własny oddech.";
-    mysl = `❄️ ${frostGreeting} Odkręcaj kaloryfer na maksa, gorąca herbata i pełna ostrożność za kółkiem! 🚗🧊🥶`;
+        ? "Słupek rtęci zjeżdża poniżej zera! Na mostach wyrasta czarny lód – rano skrobaczka w dłoń i pełne skupienie na drogach!"
+        : "Zimowy ziąb szczypie w nos! Ziemia zamarznięta na kość, widać własny oddech – prawdziwy grudzień uderza ze zdwojoną siłą.";
+    mysl = `❄️ ${frostGreeting} Odkręcaj grzejniki, wjeżdża gorąca herbata i zdejmujemy nogę z gazu! 🚗🧊🥶`;
     cardBg = "linear-gradient(135deg, rgba(30, 58, 138, 0.7), rgba(15, 23, 42, 0.9))";
     textColor = "#ffffff";
     titleColor = "#38bdf8";
 } else if (t <= -11) {
-    mysl = "🥶 Arktyczny mróz poniżej -11°C! Przysłowie ostrzega: 'Gdy w listopadzie woda się ścina, to w styczniu mróz trzyma' – to u nas właśnie zamarzł nawet płyn do spryskiwaczy! Odpalaj grzejniki na pełną parę, barykaduj się pod kołdrą i chroń akumulator! 🧊❄️🛌";
+    mysl = "🥶 Arktyczny mróz poniżej -11°C! To już nie żarty, tylko zamrażarka na pełnych obrotach – zaraz zamarznie nawet płyn do spryskiwaczy! Odpalaj farelkę (byle w tanich godzinach G13!), barykaduj się pod kołdrą i chroń akumulator, bo ten grudzień nie bierze jeńców! 🧊❄️🛌";
     cardBg = "linear-gradient(135deg, rgba(15, 23, 42, 0.95), rgba(2, 6, 23, 0.98))";
     textColor = "#ffffff";
     titleColor = "#a5f3fc";
