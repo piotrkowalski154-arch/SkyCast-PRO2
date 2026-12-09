@@ -1600,10 +1600,11 @@ body.night-mode .rss-card {
   } else if (iconCode.startsWith("13")) {
    icon = "❄️";
   } else if (iconCode === "50n") {
-   icon = '<img src="mgla-noc.gif" alt="Mgła noc" class="weather-gif">';
-  } else if (iconCode === "50d") {
-   icon = '<img src="mgla-dzien.gif" alt="Mgła dzień" class="weather-gif">';
+  icon = '<img src="mgla-noc.gif" alt="" class="weather-gif">';
+} else if (iconCode === "50d") {
+  icon = '<img src="mgla-dzien.gif" alt="" class="weather-gif">';
   }
+  
 
   return { desc: description || "Zmienne warunki", icon: `<span class="anim-float" style="${style3D}">${icon}</span>` };
  }
