@@ -1588,6 +1588,25 @@ else if (iconCode.startsWith("50")) icon = "🌫️";
 
 return { desc: description || "Zmienne warunki", icon: `<span class="anim-float" style="${style3D}">${icon}</span>` };
  }
+  const iconCode = data.weather[0].icon;
+const weatherId = data.weather[0].id;
+let icon = "";
+
+if (iconCode === "50d") {
+  icon = '<img src="mgla-dzien.gif" alt="Mgła dzień" class="weather-gif">';
+} else if (iconCode === "50n") {
+  icon = '<img src="mgla-noc.gif" alt="Mgła noc" class="weather-gif">';
+} else if (weatherId === 511) {
+  // 511 to w OpenWeatherMap dokładnie marznący deszcz
+  icon = '<img src="marznacy-deszcz.gif" alt="Marznący deszcz" class="weather-gif">';
+} else if (weatherId >= 611 && weatherId <= 616) {
+  // 611-616 to deszcz ze śniegiem (sleet)
+  icon = '<img src="deszcz-snieg.gif" alt="Deszcz ze śniegiem" class="weather-gif">';
+} else if (iconCode.startsWith("13")) {
+  // Cała reszta z kodem 13 to zwykłe opady śniegu
+  icon = '<img src="snieg.gif" alt="Opady śniegu" class="weather-gif">';
+}
+  
 
  function ocenaPowietrza(aqi) {
  if (aqi <= 20) return { tekst: "Bardzo Dobra", ikona: "🟢", kolor: "var(--green)" };
