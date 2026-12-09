@@ -79,18 +79,25 @@
 }
 
 .hero-icon {
- font-size: 5rem;
- line-height: 1;
+ width: 110px;
+ height: 110px;
+ border-radius: 18px;
+ overflow: hidden;
  display: flex;
  align-items: center;
  justify-content: center;
+ flex-shrink: 0;
 }
 
 .hero-icon .weather-gif {
- width: 115px;
- height: 115px;
- border-radius: 18px;
+ width: 100%;
+ height: 100%;
+ object-fit: cover;
+ transform: scale(1.45);
 }
+  
+
+
 
 .h-box .weather-gif {
  width: 46px;
