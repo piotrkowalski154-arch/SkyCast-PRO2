@@ -1149,7 +1149,7 @@ body.night-mode .rss-card {
  let alertIMGW = "";
  const dniTygodnia = [
   'Niedziela',
-  'Pon🐪☕',
+  'Poniedziałek',
   'Wtorek',
   'Środa ',
   'Czwartek',
@@ -1184,32 +1184,35 @@ body.night-mode .rss-card {
     margin: 0;
    `;
 
-   const TYTUL_WEEKEND = 'OGÓLNOPOLSKA PROGNOZA SKYCAST PRO: GRUDNIOWY CHŁÓD W CAŁYM KRAJU (08.12 – 10.12) ❄️';
-   const GODZINA_WEEKEND = '19:40';
+const TYTUL_WEEKEND = '❄️ RAPORT METEO SKYCAST: PROGNOZA NA WEEKEND DLA CAŁEJ POLSKI (11.12 – 13.12)';
+const GODZINA_WEEKEND = '22:05';
 
-   const tresc = 'Siemanko, załoga w całej Polsce! 📡 Czas na świeży, ogólnopolski meldunek pogodowy na najbliższe trzy dni (8–10 grudnia) — od Bałtyku aż po Tatry! 🇵🇱❄️\n\n' +
-    '🗺️ SZCZEGÓŁOWA PROGNOZA DLA POLSKI (8 – 10 GRUDNIA)\n\n' +
-    '🌊 PÓŁNOC I WYBRZEŻE (Gdańsk, Trójmiasto, Pomorze, Mazury):\n' +
-    '• Wtorek (08.12): Pochmurno i wilgotno (ok. 2–3°C w dzień, 0°C w nocy) ☁️, nad samym morzem rześki wiatr znad Bałtyku 🌬️.\n' +
-    '• Środa (09.12): Przelotna mżawka i deszcz ze śniegiem (ok. 2°C w dzień, -1°C w nocy) 🌧️.\n' +
-    '• Czwartek (10.12): Więcej przejaśnień zza chmur ⛅, chłodniej (ok. 1°C w dzień, -2°C w nocy) 🌡️.\n\n' +
-    '🏙️ CENTRUM I WSCHÓD (Warszawa, Łódź, Lublin, Białystok):\n' +
-    '• Wtorek (08.12): Duże zachmurzenie i gęste powietrze (ok. 0–1°C w dzień, -3°C w nocy) ☁️.\n' +
-    '• Środa (09.12): Chłodny, pochmurny dzień (ok. 0°C w dzień, -3°C w nocy) z lokalnym prószeniem śniegu ❄️.\n' +
-    '• Czwartek (10.12): Wyżowe przejaśnienia ⛅, ale rześko (ok. -1°C w dzień, do -4°C w nocy) 🥶.\n\n' +
-    '🧭 ZACHÓD (Wrocław, Poznań, Szczecin):\n' +
-    '• Wtorek (08.12): Najłagodniej w kraju (ok. 3–4°C w dzień, 0°C w nocy), przewaga chmur z chwilami słońca ⛅.\n' +
-    '• Środa (09.12): Pochmurno z przelotną mżawką (ok. 2–3°C w dzień, -1°C w nocy) 🌧️.\n' +
-    '• Czwartek (10.12): Pogodnie i rześko (ok. 1–2°C w dzień, -2°C w nocy) ☀️.\n\n' +
-    '🏔️ POŁUDNIE I GÓRY (Kraków, Katowice, Podhale):\n' +
-    '• Wtorek (08.12): Zimno i wilgotno (ok. 0–1°C w dzień, -3°C w nocy) ☁️, w górach lekki mróz i szron ❄️.\n' +
-    '• Środa (09.12): Pochmurno (ok. 0°C w dzień, -3°C w nocy), lokalnie słabe opady śniegu 🌨️.\n' +
-    '• Czwartek (10.12): Więcej słońca ☀️, ale surowy, zimowy chłód (ok. -1°C w dzień, do -5°C w nocy i na Podhalu) 🥶.\n\n' +
-    '🧭 KRÓTKI KOMPAS BIOMETEO:\n' +
-    '• Ciśnienie będzie powoli rosnąć w kierunku czwartku 📈 — mimo ujemnych temperatur w nocy, czwartkowe słońce wyraźnie poprawi nastrój w całym kraju! ☀️\n\n' +
-    '📻 SKYCAST PRO RADIO - TWÓJ MUZYCZNY AZYL 🎧:\n' +
-    'Zimno i ciemno za oknem? Zróbcie sobie gorącą herbatę ☕, odpalajcie głębokie bity w naszym radiu 🎶 i ładujcie baterie w ciepłym domu! 🏡';
+const tresc = '👋 Witajcie! Przed nami drugi grudniowy weekend (11–13 grudnia) – sprawdźcie świeży przegląd pogody dla każdego regionu Polski.\n\n' +
+'🇵🇱 SZCZEGÓŁOWA PROGNOZA DLA POLSKI (11 – 13 GRUDNIA)\n\n' +
+'🌊 PÓŁNOC I WYBRZEŻE (Gdańsk, Trójmiasto, Pomorze, Mazury):\n' +
+'• Piątek (11.12): [warunki i temp. dzień/noc]\n' +
+'• Sobota (12.12): [warunki i temp. dzień/noc]\n' +
+'• Niedziela (13.12): [warunki i temp. dzień/noc]\n\n' +
+'🏙️ CENTRUM I WSCHÓD (Warszawa, Łódź, Lublin, Białystok):\n' +
+'• Piątek (11.12): [warunki i temp. dzień/noc]\n' +
+'• Sobota (12.12): [warunki i temp. dzień/noc]\n' +
+'• Niedziela (13.12): [warunki i temp. dzień/noc]\n\n' +
+'🌤️ ZACHÓD (Wrocław, Poznań, Szczecin):\n' +
+'• Piątek (11.12): [warunki i temp. dzień/noc]\n' +
+'• Sobota (12.12): [warunki i temp. dzień/noc]\n' +
+'• Niedziela (13.12): [warunki i temp. dzień/noc]\n\n' +
+'⛰️ POŁUDNIE I GÓRY (Kraków, Katowice, Podhale):\n' +
+'• Piątek (11.12): [warunki i temp. dzień/noc]\n' +
+'• Sobota (12.12): [warunki i temp. dzień/noc]\n' +
+'• Niedziela (13.12): [warunki i temp. dzień/noc]\n\n' +
+'🧭 KRÓTKI KOMPAS BIOMETEO:\n' +
+'• [ciśnienie i wpływ pogody na samopoczucie w weekend]\n\n' +
+'🎧 SKYCAST PRO RADIO – TWÓJ MUZYCZNY AZYL:\n' +
+'Zimowy wieczór za oknem? Zróbcie sobie gorącą herbatę, rozsiądźcie się wygodnie i odpalajcie grudniowe sety house prosto z naszego odtwarzacza!';
+   
 
+
+   
    okienko.innerHTML = `
     <div style="
      width: 100%;
