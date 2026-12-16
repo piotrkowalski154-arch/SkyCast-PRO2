@@ -1191,34 +1191,35 @@ body.night-mode .rss-card {
     box-sizing: border-box;
     margin: 0;
    `;
+const TYTUL_WEEKEND = '❄️ RAPORT METEO SKYCAST: PROGNOZA NA KOŃCÓWKĘ TYGODNIA I WEEKEND DLA CAŁEJ POLSKI (17.12 – 20.12)';
+const GODZINA_WEEKEND = '21:52';
 
-const TYTUL_WEEKEND = '❄️ RAPORT METEO SKYCAST: PROGNOZA NA START TYGODNIA DLA CAŁEJ POLSKI (14.12 – 16.12)';
-const GODZINA_WEEKEND = '21:07';
-
-const tresc = '👋 Witajcie! Przed nami mocny zwrot w grudniowej pogodzie (14–16 grudnia) – od zimowego poniedziałku, przez wtorkową strefę marznącego deszczu i gołoledzi, aż po wyraźną odwilż w środę.\n\n' +
-'🇵🇱 SZCZEGÓŁOWA PROGNOZA DLA POLSKI (14 – 16 GRUDNIA)\n\n' +
+const tresc = '👋 Witajcie! Po środowej odwilży w drugiej połowie tygodnia (17–20 grudnia) pogoda zacznie się stopniowo uspokajać i lekko ochładzać – czekają nas mgliste poranki, przelotne opady mieszane, a w weekend powrót lekkiego, zimowego chłodu i przejaśnień.\n\n' +
+'🇵🇱 SZCZEGÓŁOWA PROGNOZA DLA POLSKI (17 – 20 GRUDNIA)\n\n' +
 '🌊 PÓŁNOC I WYBRZEŻE (Gdańsk, Trójmiasto, Pomorze, Mazury):\n' +
-'• Poniedziałek (14.12): -1 do 2°C (noc -4 do -1°C). Przelotny śnieg, nad Zatoką Gdańską deszcz ze śniegiem i porywy wiatru do 55 km/h.\n' +
-'• Wtorek (15.12): 0 do 2°C na wschodzie regionu, na Pomorzu Zachodnim skok do 8°C. Śnieg przechodzący w deszcz ze śniegiem, marznący deszcz (gołoledź!) i deszcz.\n' +
-'• Środa (16.12): 3 do 5°C na Mazurach, 7 do 9°C na zachodzie wybrzeża. Pełna odwilż, pochmurno, miejscami deszcz, mżawka i silniejszy wiatr nad morzem.\n\n' +
+'• Czwartek (17.12): 3 do 5°C na Mazurach, 6 do 7°C nad zatoką. Pochmurno, lokalnie mżawka i słabnący wiatr z zachodu.\n' +
+'• Piątek (18.12): 1 do 3°C (noc do -2°C na Mazurach). Przelotny deszcz ze śniegiem, wieczorem lokalne oblodzenia.\n' +
+'• Sobota (19.12): 0 do 2°C na wschodzie, 3 do 4°C nad morzem. Więcej przejaśnień, sucho i spokojniejszy wiatr.\n' +
+'• Niedziela (20.12): -1 do 1°C na Warmii i Mazurach, 2 do 3°C na wybrzeżu. Rano przymrozki i mgły, w dzień sporo słońca.\n\n' +
 '🏙️ CENTRUM I WSCHÓD (Warszawa, Łódź, Lublin, Białystok):\n' +
-'• Poniedziałek (14.12): -2 do 1°C (noc -7 do -3°C). Zimowo, okresowe opady śniegu (lokalnie przyrost 2–7 cm) i śliskie drogi.\n' +
-'• Wtorek (15.12): Wschód -1 do 0°C, centrum 0 do 2°C (rano nawet -7°C). Strefa opadów mieszanych i groźnego marznącego deszczu – uwaga na nagłą gołoledź!\n' +
-'• Środa (16.12): Wschód 2 do 5°C, centrum 4 do 6°C. Wyraźna odwilż i roztopy; pochmurno z deszczem, mżawką i mgłami (rano na wschodzie jeszcze lokalnie ślisko).\n\n' +
+'• Czwartek (17.12): Wschód 2 do 4°C, centrum 4 do 5°C. Pochmurno, miejscami słaby deszcz lub mżawka i poranne zamglenia.\n' +
+'• Piątek (18.12): 0 do 2°C (noc -3 do -1°C). Przelotne opady deszczu ze śniegiem i mokrego śniegu – po zmroku ślisko na drogach!\n' +
+'• Sobota (19.12): Wschód -1 do 0°C, centrum 0 do 2°C. Stopniowe rozpogodzenia od zachodu, bez większych opadów.\n' +
+'• Niedziela (20.12): -2 do 1°C (rano lokalnie -5°C na Podlasiu i Lubelszczyźnie). Rześko, sucho, z przejaśnieniami i uwagą na poranny szron.\n\n' +
 '🌤️ ZACHÓD (Wrocław, Poznań, Szczecin):\n' +
-'• Poniedziałek (14.12): -1 do 1°C (noc -4 do -2°C). Chłodno, pochmurno, na południu regionu jeszcze przelotny śnieg.\n' +
-'• Wtorek (15.12): Gwałtowne ocieplenie – od 5°C w Wielkopolsce do 7–8°C w Lubuskiem i na Pomorzu Zachodnim. Przejściowo opady mieszane i marznące, szybko przechodzące w deszcz.\n' +
-'• Środa (16.12): 9 do 10°C (miejscami do 11°C). Silna odwilż, miejscami deszcz i mgły, a po południu na południu regionu możliwe przejaśnienia.\n\n' +
+'• Czwartek (17.12): 6 do 8°C. Pochmurno z przejaśnieniami na Dolnym Śląsku, lokalnie przelotny deszcz.\n' +
+'• Piątek (18.12): 3 do 5°C (noc -1 do 1°C). Więcej słońca, po południu i wieczorem miejscami gęste mgły.\n' +
+'• Sobota (19.12): 2 do 4°C. Spokojna, stabilna pogoda z umiarkowanym zachmurzeniem i słabym wiatrem.\n' +
+'• Niedziela (20.12): 1 do 3°C (rano lekki przymrozek -2 do 0°C). Pogodnie i sucho – dobre warunki na weekendowe trasy.\n\n' +
 '⛰️ POŁUDNIE I GÓRY (Kraków, Katowice, Podhale):\n' +
-'• Poniedziałek (14.12): -1 do 1°C, w kotlinach górskich -3 do -1°C. Nadal śnieg (5–8 cm, w górach 12–15 cm), wysoko w Karpatach porywy do 60 km/h.\n' +
-'• Wtorek (15.12): 0 do 2°C po mroźnym poranku. Przechodzący front przyniesie śnieg zmieniający się w marznący deszcz i deszcz – bardzo zdradliwe oblodzenia na trasach.\n' +
-'• Środa (16.12): 4 do 6°C (rano mróz tylko w Bieszczadach -3 do -2°C). Odwilż i szybkie topnienie śniegu, na Śląsku i w zachodniej Małopolsce szansa na rozpogodzenia; silniejszy wiatr na pogórzu.\n\n' +
+'• Czwartek (17.12): 3 do 5°C, na Podhalu 0 do 2°C. Pochmurno, miejscami mżawka, a w wyższych partiach gór opady śniegu.\n' +
+'• Piątek (18.12): 1 do 3°C, w kotlinach górskich -2 do 0°C. Przelotny deszcz ze śniegiem i śnieg; wieczorem uwaga na lokalną gołoledź.\n' +
+'• Sobota (19.12): 0 do 2°C, w górach -4 do -2°C. Przejaśnienia na Śląsku i w Małopolsce, w Tatrach i Beskidach warunki typowo zimowe.\n' +
+'• Niedziela (20.12): -1 do 1°C (rano w Krakowie i okolicach ok. -4°C). Słonecznie i rześko, rano mgły w dolinach i śliskie lokalne odcinki.\n\n' +
 '🧭 KRÓTKI KOMPAS BIOMETEO:\n' +
-'• Poniedziałek z obciążeniem zimnem, a we wtorek i środę gwałtowny skok temperatury i przejście frontu obniżą koncentrację oraz mogą powodować bóle głowy i senność. Biomet przeważnie niekorzystny.\n\n' +
+'• Czwartek i piątek z przewagą wilgoci i niskich chmur mogą lekko obniżać energię, ale w sobotę i niedzielę wzrost ciśnienia oraz więcej przejaśnień wyraźnie poprawią samopoczucie i koncentrację.\n\n' +
 '🎧 SKYCAST PRO RADIO – TWÓJ MUZYCZNY AZYL:\n' +
-'Zmienna pogoda za oknem? Zróbcie sobie gorącą herbatę, wrzućcie na luz i odpalajcie grudniowe sety house prosto z naszego odtwarzacza!';
-
-
+'Zmienna aura za oknem? Zróbcie sobie gorącą herbatę, wrzućcie na luz i odpalajcie grudniowe sety house prosto z mojego odtwarzacza!';
 
    
    okienko.innerHTML = `
