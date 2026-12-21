@@ -1207,35 +1207,42 @@ body.night-mode .rss-card {
     box-sizing: border-box;
     margin: 0;
    `;
-const TYTUL_WEEKEND = '🎄✨ ŚWIĄTECZNY RAPORT METEO SKYCAST: PROGNOZA NA WEEKEND I POCZĄTEK TYGODNIA (19.12 – 21.12) 🎅🌧️';
-const GODZINA_WEEKEND = '21:43';
+const TYTUL_WEEKEND = '🎄✨ ŚWIĄTECZNY RAPORT METEO SKYCAST: PROGNOZA NA OSTATNIĄ PROSTĄ PRZED WIGILIĄ (22.12 – 24.12) 🎅🌧️';
+const GODZINA_WEEKEND = '12:08';
 
-const tresc = '🎄 Ho, ho, ho — witajcie tuż przed świętami! ✨ Zamiast typowego mrozu i puchu przedświąteczny weekend (19–21 grudnia) przyniesie wyraźne ocieplenie i odwilż 🌡️. Polska zostaje pod wpływem układów niżowych niosących cieplejsze powietrze polarno-morskie, a na południu i w górach mocno zaznaczy się wiatr fenowy. Będzie sporo chmur, miejscami deszcz i poranne mgły, więc na przedświątecznych trasach jedźcie spokojnie! 🚗🎁\n\n' +
-'🇵🇱🎄 SZCZEGÓŁOWA PROGNOZA DLA POLSKI (19 – 21 GRUDNIA)\n\n' +
-'🌊🎅 PÓŁNOC I PÓŁNOCNY WSCHÓD (Gdańsk, Szczecin, Olsztyn, Białystok):\n' +
-'• Sobota (19.12): Północ 3 do 7°C, północny wschód 4 do 7°C (Olsztyn 4°C, Gdańsk 5°C, Szczecin i Białystok 6°C). Duże i umiarkowane zachmurzenie, miejscami słaby deszcz i mżawka (na płn.-wsch. opady okresowe). Rano silne zamglenia i mgły — widzialność lokalnie do ok. 200 m 🌫️.\n' +
-'• Niedziela (20.12): Wybrzeże 3 do 6°C, płn.-wsch. 5 do 8°C (Szczecin 5°C, Gdańsk 6°C, Olsztyn i Białystok 7°C). Dużo chmur z przejaśnieniami, okresowe opady deszczu i lokalnie mżawka.\n' +
-'• Poniedziałek (21.12 — prognoza wstępna): Około 4 do 8°C. Pochmurno z krótkimi przejaśnieniami, słaby i okresami umiarkowany deszcz.\n\n' +
-'🏙️⭐ CENTRUM I WSCHÓD (Warszawa, Łódź, Lublin):\n' +
-'• Sobota (19.12): Centrum 6 do 9°C (Warszawa, Łódź i Lublin 8°C). Zachmurzenie duże i umiarkowane, miejscami słaby deszcz i mżawka. Rano uważajcie na gęste mgły do ok. 200 m 🌫️.\n' +
-'• Niedziela (20.12): Centrum 7 do 9°C (Warszawa i Łódź 8°C, Lublin 9°C, na płd.-wsch. lokalnie do 11°C). Duże i umiarkowane zachmurzenie, możliwe przejaśnienia i okresowy deszcz.\n' +
-'• Poniedziałek (21.12 — prognoza wstępna): Centrum ok. 6 do 9°C, wschód ok. 6 do 10°C. Dużo chmur i przemieszczające się strefy deszczu.\n\n' +
-'🌤️🎁 ZACHÓD (Poznań, Wrocław):\n' +
-'• Sobota (19.12): Zachód 4 do 9°C, płd.-zach. 6 do 10°C (Poznań 5°C, Wrocław 8°C). Zachmurzenie duże i umiarkowane, miejscami słaby deszcz lub mżawka.\n' +
-'• Niedziela (20.12): Zachód 5 do 9°C, płd.-zach. 8 do 10°C (Poznań 7°C, Wrocław 10°C). Okresami słaby deszcz i przejaśnienia. Uwaga: wysoko w Sudetach porywy wiatru do 80 km/h 💨.\n' +
-'• Poniedziałek (21.12 — prognoza wstępna): Około 5 do 9°C. Pochmurno i mokro, lokalnie krótkie przejaśnienia.\n\n' +
-'⛰️🦌 POŁUDNIE I GÓRY (Kraków, Katowice, Rzeszów, Zakopane):\n' +
-'• Sobota (19.12): Południe 7 do 10°C (Zakopane 5°C, Kraków 7°C, Rzeszów 8°C, Katowice 10°C). Więcej przejaśnień, ale rano mgły (do ok. 200 m). Silny wiatr z płd. i płd.-zach. — na Podbeskidziu porywy do 80 km/h, wysoko w górach nawet do 110 km/h! 💨 W Tatrach powyżej 1700 m możliwy śnieg ❄️.\n' +
-'• Niedziela (20.12): Najcieplej w kraju — 9 do 11°C (na płd. i płd.-wsch. lokalnie 10–12°C; Zakopane 7°C, Kraków i Rzeszów 10°C, Katowice 11°C). Okresowe opady deszczu (także w górach), przejaśnienia i nadal wietrznie: na Podbeskidziu do 85 km/h.\n' +
-'• Poniedziałek (21.12 — prognoza wstępna): Około 8 do 12°C (przy wietrze fenowym lokalnie nawet cieplej). Dużo chmur i deszcz, a w górach lokalnie deszcz ze śniegiem i śnieg.\n\n' +
+const tresc = '🎄 Ho, ho, ho — wchodzimy na ostatnią prostą przed Wigilią! ✨ Przed nami trzy dni (22–24 grudnia) z przewagą zachmurzenia, okresowym deszczem i dodatnimi temperaturami w większości kraju 🌡️. Zamiast typowego mrozu i śniegu zapowiada się raczej wilgotny i stosunkowo łagodny początek świąt. Na ostatnich przedświątecznych trasach jedźcie spokojnie! 🚗🎁\n\n' +
+'🇵🇱🎄 SZCZEGÓŁOWA PROGNOZA DLA POLSKI (22 – 24 GRUDNIA 2026)\n\n' +
+'🗓️ WTOREK (22.12):\n' +
+'• Zachmurzenie przeważnie duże, miejscami opady deszczu — szczególnie na północy i południu kraju.\n' +
+'• Temperatura maksymalna: 2–6°C | Wiatr: słaby i umiarkowany, przeważnie zachodni i północno-zachodni.\n' +
+'• Wieczorem i w nocy opady mogą obejmować kolejne regiony Polski.\n\n' +
+'🗓️ ŚRODA (23.12):\n' +
+'• Nadal duże zachmurzenie i miejscami przelotne opady deszczu, głównie na północy i południu.\n' +
+'• Temperatura maksymalna: 2–6°C | Wiatr: słaby i umiarkowany.\n' +
+'• W górach możliwe opady śniegu. Nocą lokalnie temperatura może zbliżyć się do 0°C.\n\n' +
+'🗓️⭐ CZWARTEK (24.12 — WIGILIA):\n' +
+'• Pochmurno i wilgotno — w wielu regionach możliwe opady deszczu, okresami przelotne. Na zachodzie i w centrum mogą pojawić się większe przejaśnienia.\n' +
+'• Temperatura maksymalna: 2–6°C | Temperatura minimalna: 0–3°C (lokalnie chłodniej w rejonach podgórskich).\n' +
+'• 🏔️ W górach możliwe opady śniegu.\n\n' +
+'🗺️🎁 SYTUACJA REGIONALNA:\n' +
+'• 🌊 Pomorze: dużo chmur, miejscami opady deszczu.\n' +
+'• 🏙️ Zachód Polski: okresowe przejaśnienia, lokalnie deszcz.\n' +
+'• 🌥️ Centrum i Mazowsze: duże zachmurzenie, miejscami przelotne opady.\n' +
+'• 🌧️ Śląsk i Małopolska: wilgotna aura, lokalne opady deszczu.\n' +
+'• ❄️ Podkarpacie i obszary górskie: chłodniej, w górach możliwość opadów śniegu.\n\n' +
 '🚗🎄 NIEZBĘDNIK KIEROWCY NA PRZEDŚWIĄTECZNE TRASY:\n' +
-'• Mokry asfalt i odwilż: na nizinach śnieg będzie szybko znikać, więc uważajcie na wodę zalegającą na jezdniach.\n' +
-'• Poranne mgły (szczególnie sobota rano na północy, w centrum i na południu): widzialność miejscami do ok. 200 m.\n' +
-'• Silny wiatr na południu i w górach: Podbeskidzie, Beskidy i rejony podgórskie Karpat — trzymajcie mocno kierownicę i sprawdzajcie aktualne warunki przed wyjazdem.\n\n' +
+'• Mokra nawierzchnia: może wydłużać drogę hamowania — warto trzymać większy odstęp i spokojniejsze tempo.\n' +
+'• Lokalnie mgły: miejscami możliwa ograniczona widzialność.\n' +
+'• Noc i poranek: przy temperaturze blisko zera warto uważać na możliwe oblodzenie.\n' +
+'• Trasy górskie: warunki na drogach mogą być trudniejsze (lokalnie chłodniej i możliwy śnieg).\n\n' +
+'❄️🎄 CZY BĘDĄ BIAŁE ŚWIĘTA?\n' +
+'• Na podstawie aktualnych prognoz większe szanse na śnieg występują w górach. Na nizinach bardziej prawdopodobna pozostaje deszczowa i pochmurna aura.\n\n' +
 '✨🕯️ KRÓTKI KOMPAS BIOMETEO:\n' +
-'• Główny trend to odwilż, ciepło i sporo wilgoci — przy niższych chmurach i wietrze fenowym na południu samopoczucie może być lekko senne, więc nie forsujcie tempa podczas ostatnich zakupów i przygotowań! 🧣\n\n' +
+'• Więcej chmur, wilgoć i temperatury przeważnie powyżej zera mogą dawać lekko senną aurę — nie forsujcie tempa podczas ostatnich zakupów i przygotowań! 🧣\n\n' +
 '🎧🎶 SKYCAST PRO RADIO — ŚWIĄTECZNY AZYL:\n' +
-'Brakuje śniegu za oknem? Klimat zrobimy sami! Zaparzcie gorącą herbatę z pomarańczą i goździkami ☕, odpalcie lampki na choince 🎄 i wrzućcie zimowo-grudniowe sety house prosto z odtwarzacza SkyCast PRO! 🎅🔥';
+'Brakuje śniegu za oknem? Klimat zrobimy sami! Zaparzcie gorącą herbatę z pomarańczą i goździkami ☕, odpalcie lampki na choince 🎄 i wrzućcie zimowo-grudniowe sety house prosto z odtwarzacza SkyCast PRO! 🎅🔥\n\n' +
+'📡 Centrum Monitoringu SkyCast PRO | Prognoza opracowana: 21.12.2026.\n' +
+'Prognoza ma charakter orientacyjny — sytuacja meteorologiczna może ulec zmianie. Aktualne ostrzeżenia warto śledzić w komunikatach IMGW.';
 
    
    okienko.innerHTML = `
