@@ -1599,7 +1599,7 @@ const tresc = '🎄 Ho, ho, ho — wchodzimy na ostatnią prostą przed Wigilią
   if (typeof pobierzWiadomosci === "function") pobierzWiadomosci();
  });
 
-       function tlumaczPogodeTeraz(iconCode, description) {
+        function tlumaczPogodeTeraz(iconCode, description) {
             let icon = "☁️";
             const style3D = 'font-size: 1.5em; display: inline-block; filter: drop-shadow(2px 4px 4px rgba(0, 0, 0, 0.5));';
 
@@ -1611,9 +1611,7 @@ const tresc = '🎄 Ho, ho, ho — wchodzimy na ostatnią prostą przed Wigilią
             if (iconCode.startsWith("01")) icon = isNight ? "🌙" : "☀️"; 
             else if (iconCode.startsWith("02") || iconCode.startsWith("03")) icon = isNight ? "☁️" : "⛅"; 
             else if (iconCode.startsWith("04")) icon = "☁️"; 
-else if (iconCode.startsWith("09") || iconCode.startsWith("10")) {
-  icon = '<img src="https://cdn.meteocons.com/3.0.0-next.10/svg/fill/mostly-clear-night-drizzle.svg" alt="Deszcz" class="weather-icon" />';
-}
+            else if (iconCode.startsWith("09") || iconCode.startsWith("10")) icon = "🌧️"; 
             else if (iconCode.startsWith("11")) { 
                 icon = "⛈️";
                 description = "Burza";
@@ -1635,9 +1633,7 @@ else if (iconCode.startsWith("09") || iconCode.startsWith("10")) {
             if (iconCode.startsWith("01")) icon = isNightAPI ? "🌙" : "☀️"; 
             else if (iconCode.startsWith("02") || iconCode.startsWith("03")) icon = isNightAPI ? "☁️" : "⛅"; 
             else if (iconCode.startsWith("04")) icon = "☁️"; 
-            } else if (iconCode.startsWith("09") || iconCode.startsWith("10")) {
-  icon = '<img src=""https://cdn.meteocons.com/3.0.0-next.10/svg-static/fill/mostly-clear-night-drizzle.svg"" alt="Deszcz" class="weather-icon" />';
-}
+            else if (iconCode.startsWith("09") || iconCode.startsWith("10")) icon = "🌧️"; 
             else if (iconCode.startsWith("11")) { 
                 icon = "⛈️"; 
                 description = "Burza";
@@ -1646,8 +1642,8 @@ else if (iconCode.startsWith("09") || iconCode.startsWith("10")) {
             else if (iconCode.startsWith("50")) icon = "🌫️"; 
             
             return { desc: description || "Zmienne warunki", icon: `<span class="anim-float" style="${style3D}">${icon}</span>` };
+            return { desc: description || "Zmienne warunki", icon: `<span class="anim-float" style="${style3D}">${icon}</span>` };
 }
-
  function ocenaPowietrza(aqi) {
   if (aqi <= 20) return { tekst: "Bardzo Dobra", ikona: "🟢", kolor: "var(--green)" };
   if (aqi <= 40) return { tekst: "Dobra", ikona: "🟡", kolor: "#84cc16" };
