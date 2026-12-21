@@ -1593,75 +1593,71 @@ const tresc = '🎄 Ho, ho, ho — wchodzimy na ostatnią prostą przed Wigilią
  document.addEventListener('DOMContentLoaded', () => {
   if (typeof pobierzWiadomosci === "function") pobierzWiadomosci();
  });
-
- function tlumaczPogodeTeraz(iconCode, description) {
+function tlumaczPogodeTeraz(iconCode, description) {
   let icon = "☁️";
   const style3D = 'font-size: 1.5em; display: inline-block; filter: drop-shadow(2px 4px 4px rgba(0, 0, 0, 0.5));';
 
-  if (!iconCode) return { desc: description || "Zmienne warunki", icon: `<span class="anim-float" style="${style3D}">${icon}</span>` };
+  if (!iconCode) {
+    return { desc: description || "Zmienne warunki", icon: `<span class="anim-float" style="${style3D}">${icon}</span>` };
+  }
 
   const hour = new Date().getHours();
   const isNight = (hour >= 18 || hour < 6);
 
   if (iconCode.startsWith("01")) {
-   icon = isNight ? "🌙" : "☀️";
+    icon = isNight ? "🌙" : "☀️";
   } else if (iconCode.startsWith("02") || iconCode.startsWith("03")) {
-   icon = isNight ? "☁️" : "⛅";
+    icon = isNight ? "☁️" : "⛅";
   } else if (iconCode.startsWith("04")) {
-   icon = "☁️";
-   } else if (iconCode.startsWith("09") || iconCode.startsWith("10")) {
-   icon = `<img src="./deszcz.gif" alt="Deszcz" class="weather-gif" />`;
-}
-
-
+    icon = "☁️";
+  } else if (iconCode.startsWith("09") || iconCode.startsWith("10")) {
+    icon = `<img src="./deszcz.gif" alt="Deszcz" class="weather-gif" />`;
   } else if (iconCode.startsWith("11")) {
-   icon = "⛈️";
-   description = "Burza";
+    icon = "⛈️";
+    description = "Burza";
   } else if (iconCode.startsWith("13")) {
-   icon = "❄️";
+    icon = "❄️";
   } else if (iconCode === "50n") {
-   icon = '<img src="mgla-noc.gif" falt="mgła-noc" class="weather-gif">';
-    
+    icon = `<img src="./mgla-noc.gif" alt="Mgła - noc" class="weather-gif" />`;
   } else if (iconCode === "50d") {
-   icon = '<img src="Zamglenia-dzień.gif" alt="mgła-dzień" class="weather-gif">';
-
+    icon = `<img src="./mgla-dzien.gif" alt="Mgła - dzień" class="weather-gif" />`;
   }
 
   return { desc: description || "Zmienne warunki", icon: `<span class="anim-float" style="${style3D}">${icon}</span>` };
- }
+}
 
- function tlumaczPogodePrognoza(iconCode, description) {
+function tlumaczPogodePrognoza(iconCode, description) {
   let icon = "☁️";
   const style3D = 'font-size: 1.3em; display: inline-block; filter: drop-shadow(2px 4px 4px rgba(0, 0, 0, 0.5));';
 
-  if (!iconCode) return { desc: description || "Zmienne warunki", icon: `<span class="anim-float" style="${style3D}">${icon}</span>` };
+  if (!iconCode) {
+    return { desc: description || "Zmienne warunki", icon: `<span class="anim-float" style="${style3D}">${icon}</span>` };
+  }
 
   const isNightAPI = iconCode.endsWith("n");
 
   if (iconCode.startsWith("01")) {
-   icon = isNightAPI ? "🌙" : "☀️";
+    icon = isNightAPI ? "🌙" : "☀️";
   } else if (iconCode.startsWith("02") || iconCode.startsWith("03")) {
-   icon = isNightAPI ? "☁️" : "⛅";
+    icon = isNightAPI ? "☁️" : "⛅";
   } else if (iconCode.startsWith("04")) {
-   icon = "☁️";
-} else if (iconCode.startsWith("09") || iconCode.startsWith("10")) {
-   icon = `<img src="./deszcz.gif" alt="Deszcz" class="weather-gif" />`;
-  }
-  
+    icon = "☁️";
+  } else if (iconCode.startsWith("09") || iconCode.startsWith("10")) {
+    icon = `<img src="./deszcz.gif" alt="Deszcz" class="weather-gif" />`;
   } else if (iconCode.startsWith("11")) {
-   icon = "⛈️";
-   description = "Burza";
+    icon = "⛈️";
+    description = "Burza";
   } else if (iconCode.startsWith("13")) {
-   icon = "❄️";
+    icon = "❄️";
   } else if (iconCode === "50n") {
-  icon = '<img src="mgla-noc.gif" alt="" class="weather-gif">';
-} else if (iconCode === "50d") {
-  icon = '<img src="mgla-dzien.gif" alt="" class="weather-gif">';
+    icon = `<img src="./mgla-noc.gif" alt="Mgła - noc" class="weather-gif" />`;
+  } else if (iconCode === "50d") {
+    icon = `<img src="./mgla-dzien.gif" alt="Mgła - dzień" class="weather-gif" />`;
   }
-  
 
   return { desc: description || "Zmienne warunki", icon: `<span class="anim-float" style="${style3D}">${icon}</span>` };
- }
+}
+
 
  function ocenaPowietrza(aqi) {
   if (aqi <= 20) return { tekst: "Bardzo Dobra", ikona: "🟢", kolor: "var(--green)" };
