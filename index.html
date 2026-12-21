@@ -1766,93 +1766,95 @@ function tlumaczPogodePrognoza(iconCode, description) {
   } else {
    if (alert24Card) alert24Card.style.display = "none";
   }
-
 const widget = document.getElementById('thesisWidget');
-  if (widget) widget.style.display = 'block';
-  let mysl = "21 grudnia za oknem – trzy dni do Wigilii, najkrótszy dzień w roku, słońce ucieka przed szesnastą, a lista rzeczy 'do zrobienia na święta' dziwnie nie maleje. Zaparz dobrą kawę i bez spiny, ze wszystkim zdążysz. ☕";
-  let cardBg = isNight ? "rgba(15, 23, 42, 0.7)" : "rgba(255, 255, 255, 0.25)";
-  let textColor = isNight ? "#e2e8f0" : "#0f172a";
-  let titleColor = isNight ? "#38bdf8" : "#0284c7";
+if (widget) widget.style.display = 'block';
 
-  const t = currentData.main.temp;
+let mysl = "21 grudnia za oknem – trzy dni do Wigilii, najkrótszy dzień w roku, słońce ucieka przed szesnastą, a lista rzeczy 'do zrobienia na święta' dziwnie nie maleje. Zaparz dobrą kawę i bez spiny, ze wszystkim zdążysz. ☕";
+let cardBg = isNight ? "rgba(15, 23, 42, 0.7)" : "rgba(255, 255, 255, 0.25)";
+let textColor = isNight ? "#e2e8f0" : "#0f172a";
+let titleColor = isNight ? "#38bdf8" : "#0284c7";
 
-  // --- ETAP 1: ZJAWISKA ATMOSFERYCZNE (weatherObj.id) ---
-  if (weatherObj.id >= 200 && weatherObj.id <= 232) {
-   mysl = "Burza 21 grudnia, w pierwszy dzień zimy? Coś się mocno rozjechało w pogodzie na trzy dni przed Wigilią. Lepiej zostać w domu, zrobić herbatę z imbirem i popatrzeć zza szyby – bezpieczniej niż testować parasol pod wiatr. ⚡";
-   cardBg = "linear-gradient(135deg, rgba(124, 58, 237, 0.5), rgba(76, 29, 149, 0.7))";
-   textColor = "#ffffff";
-   titleColor = "#c084fc";
-  } else if (weatherObj.id >= 500 && weatherObj.id <= 531) {
-   mysl = "Zamiast śniegu jak z pocztówki mamy deszcz i mokry chodnik. Trzy dni do Wigilii i start astronomicznej zimy, a za oknem bardziej przedłużony listopad. Jeśli nie musisz lecieć po ostatnie prezenty, koc i ciepła pizza wygrywają dziś z wychodzeniem. 🌧️🍕";
-   cardBg = "linear-gradient(135deg, rgba(59, 130, 246, 0.5), rgba(29, 78, 216, 0.7))";
-   textColor = "#ffffff";
-   titleColor = "#60a5fa";
-  } else if (weatherObj.id >= 600 && weatherObj.id <= 622) {
-   mysl = "No i wreszcie zima przywitała się jak należy! Trzy dni do Świąt, sypie śnieg, więc jest szansa, że na Wigilię nie będziemy patrzeć na szare błoto. Na trasie tylko spokojnie – bez brawury na podjazdach. ❄️🚗";
-   cardBg = "linear-gradient(135deg, rgba(224, 242, 254, 0.7), rgba(125, 211, 252, 0.8))";
-   textColor = "#0f172a";
-   titleColor = "#0284c7";
-  } else if (weatherObj.id === 800 && isNight) {
-   mysl = "Zero chmur w najdłuższą noc w roku – niby ładnie widać gwiazdy, ale to oznacza jedno: mróz zaraz zrobi swoje przy gruncie. Jeśli auto stoi pod chmurką, rano szyby raczej nie odpuszczą bez skrobaczki. 🌌";
-   cardBg = "linear-gradient(135deg, rgba(15, 23, 42, 0.7), rgba(2, 6, 23, 0.9))";
-   textColor = "#ffffff";
-   titleColor = "#38bdf8";
-  } else if (weatherObj.id === 800 && !isNight) {
-   mysl = "Słońce 21 grudnia – towar deficytowy. Dziś najkrótszy dzień w roku, więc jak masz chwilę, wyskocz na krótki spacer, zanim około szesnastej znowu zgaszą światło. Od jutra dnia zacznie już przybywać! ☀️";
-   cardBg = "linear-gradient(135deg, rgba(253, 224, 71, 0.6), rgba(234, 179, 8, 0.7))";
-   textColor = "#1e293b";
-   titleColor = "#0f172a";
+const t = currentData.main.temp;
 
-  // --- ETAP 2: DRABINKA TEMPERATUR (currentData.main.temp) ---
-  } else if (t > 30) {
-   mysl = "Ponad 30 stopni 21 grudnia, w pierwszy dzień zimy? Chyba ktoś pomylił termometr z piecem ustawionym na 340 stopni albo przez pomyłkę wysłał nas na drugą półkulę. Zamiast grzańca dzisiaj wchodzi zimna woda i cień. 🥵";
-   cardBg = "linear-gradient(135deg, rgba(239, 68, 68, 0.5), rgba(185, 28, 28, 0.7))";
-   textColor = "#ffffff";
-   titleColor = "#fca5a5";
-  } else if (t >= 20 && t <= 30) {
-   let timeGreeting = isNight
+// --- ETAP 1: ZJAWISKA ATMOSFERYCZNE (weatherObj.id) ---
+if (weatherObj.id >= 200 && weatherObj.id <= 232) {
+  mysl = "Burza 21 grudnia, w pierwszy dzień zimy? Coś się mocno rozjechało w pogodzie na trzy dni przed Wigilią. Lepiej zostać w domu, zrobić herbatę z imbirem i popatrzeć zza szyby – bezpieczniej niż testować parasol pod wiatr. ⚡";
+  cardBg = "linear-gradient(135deg, rgba(124, 58, 237, 0.5), rgba(76, 29, 149, 0.7))";
+  textColor = "#ffffff";
+  titleColor = "#c084fc";
+} else if (weatherObj.id >= 500 && weatherObj.id <= 531) {
+  mysl = "Zamiast śniegu jak z pocztówki mamy deszcz i mokry chodnik. Trzy dni do Wigilii i start astronomicznej zimy, a za oknem bardziej przedłużony listopad. Jeśli nie musisz lecieć po ostatnie prezenty, koc i ciepła pizza wygrywają dziś z wychodzeniem. 🌧️🍕";
+  cardBg = "linear-gradient(135deg, rgba(59, 130, 246, 0.5), rgba(29, 78, 216, 0.7))";
+  textColor = "#ffffff";
+  titleColor = "#60a5fa";
+} else if (weatherObj.id >= 600 && weatherObj.id <= 622) {
+  mysl = "No i wreszcie zima przywitała się jak należy! Trzy dni do Świąt, sypie śnieg, więc jest szansa, że na Wigilię nie będziemy patrzeć na szare błoto. Na trasie tylko spokojnie – bez brawury na podjazdach. ❄️🚗";
+  cardBg = "linear-gradient(135deg, rgba(224, 242, 254, 0.7), rgba(125, 211, 252, 0.8))";
+  textColor = "#0f172a";
+  titleColor = "#0284c7";
+} else if (weatherObj.id === 800 && isNight) {
+  mysl = "Zero chmur w najdłuższą noc w roku – niby ładnie widać gwiazdy, ale to oznacza jedno: mróz zaraz zrobi swoje przy gruncie. Jeśli auto stoi pod chmurką, rano szyby raczej nie odpuszczą bez skrobaczki. 🌌";
+  cardBg = "linear-gradient(135deg, rgba(15, 23, 42, 0.7), rgba(2, 6, 23, 0.9))";
+  textColor = "#ffffff";
+  titleColor = "#38bdf8";
+} else if (weatherObj.id === 800 && !isNight) {
+  mysl = "Słońce 21 grudnia – towar deficytowy. Dziś najkrótszy dzień w roku, więc jak masz chwilę, wyskocz na krótki spacer, zanim około szesnastej znowu zgaszą światło. Od jutra dnia zacznie już przybywać! ☀️";
+  cardBg = "linear-gradient(135deg, rgba(253, 224, 71, 0.6), rgba(234, 179, 8, 0.7))";
+  textColor = "#1e293b";
+  titleColor = "#0f172a";
+// --- ETAP 2: DRABINKA TEMPERATUR (currentData.main.temp) ---
+} else if (t > 30) {
+  mysl = "Ponad 30 stopni 21 grudnia, w pierwszy dzień zimy? Chyba ktoś pomylił termometr z piecem ustawionym na 340 stopni albo przez pomyłkę wysłał nas na drugą półkulę. Zamiast grzańca dzisiaj wchodzi zimna woda i cień. 🥵";
+  cardBg = "linear-gradient(135deg, rgba(239, 68, 68, 0.5), rgba(185, 28, 28, 0.7))";
+  textColor = "#ffffff";
+  titleColor = "#fca5a5";
+} else if (t >= 20 && t <= 30) {
+  let timeGreeting = isNight
     ? "Ciepły wieczór w najdłuższą noc w roku – człowiek mógłby wyjść w samej bluzie i w ogóle zapomnieć, że za trzy dni Wigilia."
     : "Ponad 20 stopni na trzy dni przed Świętami i start zimy. Kurtka zimowa zostaje w szafie, a zamiast szukać czapki można przejść się w samej bluzie.";
-   mysl = `${timeGreeting} Bierzemy taką pogodę w ciemno, póki trwa. 😎`;
-   cardBg = isNight ? "rgba(15, 23, 42, 0.65)" : "rgba(255, 255, 255, 0.3)";
-   textColor = isNight ? "#e2e8f0" : "#0f172a";
-   titleColor = isNight ? "#38bdf8" : "#0284c7";
-  } else if (t >= 10 && t < 20) {
-   let timeGreeting = isNight
+  mysl = `${timeGreeting} Bierzemy taką pogodę w ciemno, póki trwa. 😎`;
+  cardBg = isNight ? "rgba(15, 23, 42, 0.65)" : "rgba(255, 255, 255, 0.3)";
+  textColor = isNight ? "#e2e8f0" : "#0f172a";
+  titleColor = isNight ? "#38bdf8" : "#0284c7";
+} else if (t >= 10 && t < 20) {
+  let timeGreeting = isNight
     ? "Wyjątkowo łagodny wieczór jak na pierwszy dzień zimy. Zero mrozu, całkiem przyjemnie na krótkie przewietrzenie głowy."
     : "Ponad dziesięć stopni na plusie na trzy dni przed Wigilią. Świątecznego klimatu w pogodzie mało, ale przynajmniej zakupy ogarniesz bez skrobania szyb i marznięcia na przystanku.";
-   mysl = `${timeGreeting} Trzymamy spokojne tempo i bez pośpiechu. ☕`;
-   cardBg = isNight ? "rgba(15, 23, 42, 0.7)" : "rgba(255, 255, 255, 0.25)";
-   textColor = isNight ? "#e2e8f0" : "#0f172a";
-   titleColor = isNight ? "#38bdf8" : "#0284c7";
-  } else if (t >= 5 && t < 10) {
-   let timeGreeting = isNight
+  mysl = `${timeGreeting} Trzymamy spokojne tempo i bez pośpiechu. ☕`;
+  cardBg = isNight ? "rgba(15, 23, 42, 0.7)" : "rgba(255, 255, 255, 0.25)";
+  textColor = isNight ? "#e2e8f0" : "#0f172a";
+  titleColor = isNight ? "#38bdf8" : "#0284c7";
+} else if (t >= 5 && t < 10) {
+  let timeGreeting = isNight
     ? "Typowy grudniowy wieczór na plusie – wilgotno, ciemno i wiatr lubi nieźle przewiać między blokami."
     : "Typowa odwilż na pierwszy dzień zimy: niby nie ma mrozu, ale wilgoć i chłodny wiatr robią swoje.";
-   mysl = `${timeGreeting} Dobrze się dopiąć pod szyję i uważać na śliskich pasach. 🧣`;
-   cardBg = isNight ? "rgba(15, 23, 42, 0.75)" : "rgba(226, 232, 240, 0.35)";
-   textColor = isNight ? "#e2e8f0" : "#0f172a";
-   titleColor = isNight ? "#fbbf24" : "#b45309";
-  } else if (t >= 1 && t < 5) {
-   mysl = "Najbardziej zdradliwy zakres w grudniu: w dzień niby na plusie i chlapa, a po zmroku na mostach i bocznych uliczkach potrafi nagle chwycić lód. Na nogach i w aucie warto mieć oczy dookoła głowy. 🧤";
-   cardBg = "linear-gradient(135deg, rgba(14, 116, 144, 0.5), rgba(15, 23, 42, 0.85))";
-   textColor = "#ffffff";
-   titleColor = "#67e8f9";
-  } else if (t > -11 && t < 1) {
-   let frostGreeting = isNight
+  mysl = `${timeGreeting} Dobrze się dopiąć pod szyję i uważać na śliskich pasach. 🧣`;
+  cardBg = isNight ? "rgba(15, 23, 42, 0.75)" : "rgba(226, 232, 240, 0.35)";
+  textColor = isNight ? "#e2e8f0" : "#0f172a";
+  titleColor = isNight ? "#fbbf24" : "#b45309";
+} else if (t >= 0 && t < 5) {
+  mysl = "Najbardziej zdradliwy zakres w grudniu: w dzień niby na plusie i chlapa, a po zmroku na mostach i bocznych uliczkach potrafi nagle chwycić lód. Na nogach i w aucie warto mieć oczy dookoła głowy. 🧤";
+  cardBg = "linear-gradient(135deg, rgba(14, 116, 144, 0.5), rgba(15, 23, 42, 0.85))";
+  textColor = "#ffffff";
+  titleColor = "#67e8f9";
+} else if (t > -11 && t < 0) {
+  let frostGreeting = isNight
     ? "Temperatura zeszła pod zero. Wszystko, co było mokre, właśnie zamienia się w cienki lód – rano skrobaczka będzie pierwszą rzeczą w ręku."
     : "Uczciwy grudniowy mróz na powitanie zimy – czuć go od razu po wyjściu z klatki, a para z ust robi cały świąteczny klimat.";
-   mysl = `${frostGreeting} Ciepła herbata po powrocie i trochę ostrożności na drodze. ❄️`;
-   cardBg = "linear-gradient(135deg, rgba(30, 58, 138, 0.7), rgba(15, 23, 42, 0.9))";
-   textColor = "#ffffff";
-   titleColor = "#38bdf8";
-  } else if (t <= -11) {
-   mysl = "Poniżej -11°C w pierwszy dzień zimy – to już nie lekki przymrozek, tylko konkretny mróz. W aucie akumulator pewnie nie jest zachwycony, a w domu warto przypilnować grzania (najlepiej w tańszych godzinach G13) i nie ruszać bez porządnej czapki. 🥶";
-   cardBg = "linear-gradient(135deg, rgba(15, 23, 42, 0.95), rgba(2, 6, 23, 0.98))";
-   textColor = "#ffffff";
-   titleColor = "#a5f3fc";
-  }
-             }
+  mysl = `${frostGreeting} Ciepła herbata po powrocie i trochę ostrożności na drodze. ❄️`;
+  cardBg = "linear-gradient(135deg, rgba(30, 58, 138, 0.7), rgba(15, 23, 42, 0.9))";
+  textColor = "#ffffff";
+  titleColor = "#38bdf8";
+} else if (t <= -11) {
+  mysl = "Poniżej -11°C w pierwszy dzień zimy – to już nie lekki przymrozek, tylko konkretny mróz. W aucie akumulator pewnie nie jest zachwycony, a w domu warto przypilnować grzania (najlepiej w tańszych godzinach G13) i nie ruszać bez porządnej czapki. 🥶";
+  cardBg = "linear-gradient(135deg, rgba(15, 23, 42, 0.95), rgba(2, 6, 23, 0.98))";
+  textColor = "#ffffff";
+  titleColor = "#a5f3fc";
+}
+
+
+  
+             
 
   // <- pamiętaj o tej klamrze zamykającej, bo urwała się przy kopiowaniu
   
