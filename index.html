@@ -80,7 +80,7 @@ background: linear-gradient(rgba(20, 15, 10, 0.25), rgba(20, 15, 10, 0.25)), url
   align-items: center;
   justify-content: center;
   flex-shrink: 0;
- font-size: 5rem;
+ font-size: 3rem;
 line-height: 1;
  margin: 8px 0;
   /* transform: scale(1.12); mix-blend-mode: hard-light;  <-- wyłącz na próbę, jeśli ikonka ma czyste tło */
@@ -90,7 +90,7 @@ line-height: 1;
   width: 100px;
   height: 100px;
   object-fit: contain;
-font-size: 5em;
+font-size: 3em;
  overflow: visible;
  line-height: 1;  
 }
@@ -109,13 +109,14 @@ font-size: 5em;
 
 
   .glass-panel.alert-theme {
-  background: linear-gradient(rgba(20, 15, 10, 0.25), rgba(20, 15, 10, 0.25)), url('./tlo-kierowcy.jpg');
+  background: linear-gradient(rgba(15, 20, 30, 0.55), rgba(15, 20, 30, 0.65)), url('./tlo-kierowcy.jpg');
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
-} 
-  
-
+  border: 1px solid rgba(252, 165, 165, 0.45);
+  border-radius: 18px;
+  padding: 16px;
+}
 
 
 .h-box .weather-gif {
