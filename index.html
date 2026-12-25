@@ -116,11 +116,11 @@ font-size: 3em;
   background-position: center;
   background-repeat: no-repeat;
 
-  /* 2. Cieńsza, ale mocniejsza i świecąca ramka ostrzegawcza */
-  border: 2px solid rgba(252, 165, 165, 0.8);
+  /* 2. Cieńsza, spójna pomarańczowa ramka i poświata ostrzegawcza */
+  border: 2px solid rgba(249, 115, 22, 0.8);
   border-radius: 20px;
   box-shadow:
-    0 0 18px rgba(252, 165, 165, 0.35),   /* zewnętrzna poświata alertu */
+    0 0 18px rgba(249, 115, 22, 0.35),   /* zewnętrzna poświata alertu */
     inset 0 1px 0 rgba(255, 255, 255, 0.35); /* szklany połysk u góry */
 
   padding: 16px;
@@ -941,48 +941,46 @@ body.night-mode .rss-card {
      
    
 
-    
+
 <div class="glass-panel alert-theme">
   <h3 style="text-align: center; font-weight: 900; text-transform: uppercase; letter-spacing: 1.5px; margin: 0 0 6px 0; font-size: 1.15rem; color: #fca5a5; text-shadow: 0 0 12px rgba(239, 68, 68, 0.7);">
-    🚗🎄 POGODA DLA KIEROWCÓW — WIGILIA I ŚWIĘTA (24–26.12) 🌧️❄️
+    🚗🌫️ POGODA DLA KIEROWCÓW — SOBOTA, 26.12 🌧️❄️
   </h3>
   <p style="text-align: center; margin: 0 0 14px 0; font-size: 0.85rem; color: #fde68a; font-weight: 600; letter-spacing: 0.4px;">
-    Świąteczny podgląd warunków na drogach według regionów
+    Alerty IMGW I stopnia przed gęstą mgłą (&lt;200 m) w 11 województwach i warunki na drogach
   </p>
 
   <div class="alert-grid">
     <div id="alert-polnoc" class="alert-box">
-      <img src="deszcz-mzawka-auto.gif" alt="Deszcz i porywisty wiatr na północy Polski w Święta" class="alert-gif">
-      <h4>🌧️ Północ i Północny Zachód</h4>
-      <span>W Wigilię mokro i wietrznie (3–7°C, porywy do 50–70 km/h), a w sobotę na Pomorzu Zachodnim możliwa mżawka. Mokry asfalt i boczne podmuchy na trasach — trzymaj większy odstęp.</span>
+      <img src="mgla-wiatr-auto.gif" alt="Gęsta mgła rano i porywisty wiatr na północy Polski" class="alert-gif">
+      <h4>🌫️ Północ i Północny Zachód</h4>
+      <span>Rano gęsta mgła (&lt;200 m): zachodniopomorskie (0:00–12:00), pomorskie (do 9:00 lub 12:00), kujawsko-pomorskie i warmińsko-mazurskie (do 9:00). W dzień miejscami słaby deszcz (3–8°C) i okresami porywisty wiatr z S/SW; w nocy nad morzem do 5°C.</span>
     </div>
 
     <div id="alert-centrum" class="alert-box">
-      <img src="deszcz-mzawka-auto.gif" alt="Deszcz w Wigilię i poranne mgły w centrum oraz na wschodzie Polski" class="alert-gif">
+      <img src="deszcz-mzawka-auto.gif" alt="Poranna mgła, słaby deszcz i ryzyko oblodzeń po zmroku w centrum i na wschodzie" class="alert-gif">
       <h4>🌧️ Centrum i Wschód</h4>
-      <span>W Wigilię pochmurno z deszczem (na wschodzie silniejszym, 3–6°C) i porywistym wiatrem. W Boże Narodzenie spokojniej, ale uwaga na poranne mgły; w sobotę coraz więcej przejaśnień.</span>
+      <span>Mgła (&lt;200 m) do 9:00 w łódzkim, mazowieckim i podlaskim. W dzień pochmurno, miejscami słaby deszcz i mokra nawierzchnia (3–8°C). Wieczorem i w nocy spadek do ok. 0°C w centrum — uwaga na lokalne oblodzenia po zmroku!</span>
     </div>
 
     <div id="alert-zachod" class="alert-box">
-      <img src="mgla-dzien.gif" alt="Łagodna aura, przelotny deszcz i mgły na zachodzie Polski" class="alert-gif">
-      <h4>🌫️ Zachód</h4>
-      <span>Najcieplej w kraju (7–9°C) i bez mrozu. W Wigilię przelotny deszcz oraz mocniejszy wiatr, a w piątek i sobotę lokalne poranne mgły i słaba mżawka — widzialność miejscami ograniczona.</span>
+      <img src="mgla-dzien.gif" alt="Poranne mgły i przejaśnienia na zachodzie oraz południowym zachodzie Polski" class="alert-gif">
+      <h4>🌫️ Zachód i Południowy Zachód</h4>
+      <span>Mgła (&lt;200 m): dolnośląskie, lubuskie i wielkopolskie (do 9:00 lub 12:00) oraz opolskie (do 9:00). W dzień 3–8°C i okresami porywisty wiatr z S/SW na zachodzie; większe przejaśnienia tylko na południowym zachodzie. W nocy na zachodzie cieplej (do 5°C).</span>
     </div>
 
     <div id="alert-poludnie" class="alert-box">
-      <img src="mgla-wiatr-auto.gif" alt="Deszcz na południu i świeży śnieg w górach na Święta" class="alert-gif">
+      <img src="deszcz-mzawka-auto.gif" alt="Chłodniej na południu, deszcz ze śniegiem i śnieg w górach" class="alert-gif">
       <h4>❄️ Południe i Góry</h4>
-      <span>W Małopolsce i na Śląsku deszczowa Wigilia i piątkowy poranek (2–7°C), w sobotę przejaśnienia. W górach i na Podhalu prawdziwa zima: do 15 cm świeżego śniegu, ok. 0–1°C i błoto pośniegowe!</span>
+      <span>W Krakowie i okolicach do 5°C (szansa na przelotny deszcz: 10–20%). W rejonach podgórskich Karpat ok. 1°C oraz deszcz ze śniegiem i śnieg; wysoko w górach sam śnieg — bardzo śliskie drogi! W nocy ok. 0°C w Małopolsce i do -4°C na Podhalu (lokalne oblodzenia).</span>
     </div>
   </div>
 
-  <p style="text-align: center; color: #fef3c7; font-size: 0.9rem; font-weight: 600; margin-top: 15px;">
-    🛣️🎁 W skrócie: w Święta (24–26.12) na nizinach łagodnie (3–9°C), ale w Wigilię mokro i wietrznie (porywy do 50–70 km/h), a 25–26.12 uwaga na poranne mgły. Prawdziwie zimowe i śliskie trasy tylko w górach i na Podhalu. Bezpiecznych powrotów do bliskich!
+  <p style="text-align: center; color: #fef3c7; font-size: 0.88rem; font-weight: 600; margin-top: 15px; line-height: 1.45;">
+    💡 We mgle: włącz ręcznie <strong>światła mijania</strong> zamiast dziennych (tryb „Auto” często nie reaguje na mgłę), <strong>nie używaj drogowych</strong> (biała ściana przed maską), a <strong>tylne przeciwmgłowe</strong> odpalaj tylko przy widzialności poniżej 50 m i wyłącz od razu po poprawie warunków. Bezpiecznej drogi!
   </p>
 </div>
-</div>
-
-
+ </div>
 
   
   
