@@ -1753,94 +1753,95 @@ const tresc = '🎄 Wesołych Świąt, Ekipo SkyCast PRO! ✨ Wchodzimy w magicz
    if (alert24Card) alert24Card.style.display = "none";
   }
 
-  const widget = document.getElementById('thesisWidget');
-  if (widget) widget.style.display = 'block';
-
-  let mysl = "Druga połowa listopada wjechała na pełnej: w sadzie goło, słońce chowa się pod pierzynę przed Katarzyną, a o szesnastej zapada egipska ciemność! Łap gorącą kawę i nie daj się listopadowej słocie! 🍂☕";
-  let cardBg = isNight ? "rgba(15, 23, 42, 0.7)" : "rgba(255, 255, 255, 0.25)";
-  let textColor = isNight ? "#e2e8f0" : "#0f172a";
-  let titleColor = isNight ? "#38bdf8" : "#0284c7";
-
-  const t = currentData.main.temp;
-
-  // --- ETAP 1: ZJAWISKA ATMOSFERYCZNE (weatherObj.id) ---
-  if (weatherObj.id >= 200 && weatherObj.id <= 232) {
-  mysl = "⚡ Pioruny w połowie grudnia?! Stare przysłowie mówi: 'Gdy w grudniu grzmi, wiatrów dużo w roku brzmi', ale Matka Natura ewidentnie zalała płytę główną kawą! Zrób gorącą herbatę z imbirem i nie ruszaj się z bazy, bo burza tuż przed Świętami to gruby błąd w symulacji! ⛈️🍵";
-   cardBg = "linear-gradient(135deg, rgba(124, 58, 237, 0.5), rgba(76, 29, 149, 0.7))";
-   textColor = "#ffffff";
-   titleColor = "#c084fc";
-  } else if (weatherObj.id >= 500 && weatherObj.id <= 531) {
-   mysl = "🌧️ Deszcz w połowie grudnia zamiast białej kołdry! Święta za pasem, a za oknem mokry asfalt, roztopy i parasole wywijane na lewą stronę. Wskakuj pod koc, wrzuć gorącą pizzę na talerz i olej ten szary prysznic za szybą! 🌧️🍕🛋️";
-   cardBg = "linear-gradient(135deg, rgba(59, 130, 246, 0.5), rgba(29, 78, 216, 0.7))";
-   textColor = "#ffffff";
-   titleColor = "#60a5fa";
-  } else if (weatherObj.id >= 600 && weatherObj.id <= 622) {
-   mysl = "❄️ 'Święta Łucja dnia przyrzuca' – a przy okazji dorzuciła nam pełnoprawny zimowy pakiet! Śnieg sypie jak na świątecznej pocztówce, drogowcy znowu walczą z żywiołem, a na podjazdach liczy się zimna krew. Odśnieżamy, czy zapadamy w sen aż do Wigilii? ⛄🚗";
-   cardBg = "linear-gradient(135deg, rgba(224, 242, 254, 0.7), rgba(125, 211, 252, 0.8))";
-   textColor = "#0f172a";
-   titleColor = "#0284c7";
-  } else if (weatherObj.id === 800 && isNight) {
-   mysl = "🌙 Kryształowe, czyste niebo w grudniową noc! Przy bezchmurnej pogodzie mróz momentalnie chwyta przy gruncie, więc rano szyby w aucie będą twarde jak szkło! Wrzucaj grube skarpety i szykuj porządną skrobaczkę na świt! 🌌🥶✨";
-   cardBg = "linear-gradient(135deg, rgba(15, 23, 42, 0.7), rgba(2, 6, 23, 0.9))";
-   textColor = "#ffffff";
-   titleColor = "#38bdf8";
-  } else if (weatherObj.id === 800 && !isNight) {
-   mysl = "☀️ Słońce w połowie grudnia?! Rób zdjęcie na pamiątkę, bo przed szesnastą znowu wyłączą światło w całej Polsce! Łap darmową witaminę D, zanim wrócą chmury – takie okienko pogodowe przed Świętami to czyste złoto! 🎄😎🚶‍♂️";
-   cardBg = "linear-gradient(135deg, rgba(253, 224, 71, 0.6), rgba(234, 179, 8, 0.7))";
-   textColor = "#1e293b";
-   titleColor = "#0f172a";
-
-  // --- ETAP 2: DRABINKA TEMPERATUR (currentData.main.temp) ---
-  } else if (t > 30) {
-   mysl = "🔥 Halo, centrala?! Ktoś podmienił połowę grudnia na środek Sahary! Zamiast zimowego mrozu mamy temperaturę jak przy rozgrzanym piecu na 340 stopni! Szukajmy lodu i cienia – Matrix oficjalnie wgrał lipiec tuż przed Wigilią! 🥵🧊🌴";
-   cardBg = "linear-gradient(135deg, rgba(239, 68, 68, 0.5), rgba(185, 28, 28, 0.7))";
-   textColor = "#ffffff";
-   titleColor = "#fca5a5";
-  } else if (t >= 20 && t <= 30) {
-   let timeGreeting = isNight
-    ? "Tropikalny wieczór w połowie grudnia – Mikołaj na bank zamienił sanie na kabriolet i sączy zimne drinki!"
-    : "Dwadzieścia stopni na półtora tygodnia przed Świętami?! Matka Natura zgubiła kartki w kalendarzu – spacer w samej bluzie zamiast w puchówce!";
-   mysl = `😎 Pełen luksus! ${timeGreeting} Bierzemy w ciemno tę przedświąteczną anomalię! 🎄☀️`;
-   cardBg = isNight ? "rgba(15, 23, 42, 0.65)" : "rgba(255, 255, 255, 0.3)";
-   textColor = isNight ? "#e2e8f0" : "#0f172a";
-   titleColor = isNight ? "#38bdf8" : "#0284c7";
-  } else if (t >= 10 && t < 20) {
-   let timeGreeting = isNight
-    ? "Wyjątkowo łagodny wieczór jak na połowę grudnia. Zero trzaskającego mrozu – w sam raz na spokojny reset z dobrą nutą w tle."
-    : "Ponad dziesięć stopni przed Świętami! Przysłowie straszy 'Grudzień z ciepłem, styczeń z piekłem', ale póki co na zakupy lecisz bez skrobania szyb.";
-   mysl = `🌤️ ${timeGreeting} Trzymamy równe tempo i nie dajemy się zwariować przedświątecznej gorączce! 🥐☕`;
-   cardBg = isNight ? "rgba(15, 23, 42, 0.7)" : "rgba(255, 255, 255, 0.25)";
-   textColor = isNight ? "#e2e8f0" : "#0f172a";
-   titleColor = isNight ? "#38bdf8" : "#0284c7";
-  } else if (t >= 5 && t < 10) {
-   let timeGreeting = isNight
-    ? "Wilgotny, chłodny wieczór w środku grudnia – odwilż robi swoje, ciemno za oknem, a wiatr lubi nieźle przewiać!"
-    : "Grudniowa odwilż na plusie! Śnieg znika w oczach, robi się rześko i mokro, a chłodny wiatr bez litości szczypie w uszy.";
-   mysl = `🧣 ${timeGreeting} Zapinaj kurtkę po samą szyję, bierz kawę na wynos i uważaj na mokrym asfalcie! ☕🧤`;
-   cardBg = isNight ? "rgba(15, 23, 42, 0.75)" : "rgba(226, 232, 240, 0.35)";
-   textColor = isNight ? "#e2e8f0" : "#0f172a";
-   titleColor = isNight ? "#fbbf24" : "#b45309";
-  } else if (t >= 1 && t < 5) {
-   mysl = "🥶 Otwarta lodówka za oknem! Najbardziej zdradliwy przedział przed Świętami – w dzień roztopy i błoto, a po zmroku wszystko na mostach i wiaduktach potrafi momentalnie przymarznąć. Ubieraj się na cebulę i nie ruszaj bez termosu! 🧤🧅☕";
-   cardBg = "linear-gradient(135deg, rgba(14, 116, 144, 0.5), rgba(15, 23, 42, 0.85))";
-   textColor = "#ffffff";
-   titleColor = "#67e8f9";
-  } else if (t > -11 && t < 1) {
-   let frostGreeting = isNight
-    ? "Słupek rtęci leci pod kreskę! Wilgoć na asfalcie w minutę zamienia się w czarny lód – rano skrobaczka w dłoń i pełne skupienie za kółkiem!"
-    : "Prawdziwy grudniowy mróz szczypie w nos! Ziemia ścięta na kamień, widać własny oddech – zima przed Świętami pokazuje pazur.";
-   mysl = `❄️ ${frostGreeting} Odkręcaj grzejniki, wjeżdża gorąca herbata z maliną i noga z gazu na trasie! 🚗🧊🥶`;
-   cardBg = "linear-gradient(135deg, rgba(30, 58, 138, 0.7), rgba(15, 23, 42, 0.9))";
-   textColor = "#ffffff";
-   titleColor = "#38bdf8";
-  } else if (t <= -11) {
-   mysl = "🥶 Arktyczny mróz poniżej -11°C! To już nie świąteczna bajka, tylko zamrażarka na pełnych obrotach – nawet zimowy płyn do spryskiwaczy prosi o litość! Odpalaj ogrzewanie (byle w tanich godzinach G13!), barykaduj się pod kołdrą i chroń akumulator przed porankiem! 🧊❄️🛌";
-   cardBg = "linear-gradient(135deg, rgba(15, 23, 42, 0.95), rgba(2, 6, 23, 0.98))";
-   textColor = "#ffffff";
-   titleColor = "#a5f3fc";
-
   
-  }
+const widget = document.getElementById('thesisWidget');
+if (widget) widget.style.display = 'block';
+
+let mysl = "Końcówka grudnia i świąteczno-noworoczny finisz wjechały na pełnej: rok się zamyka, przed szesnastą zapada egipska ciemność, a za oknem czysta zimowa loteria! Łap gorącą kawę i wrzuć spokojny tryb między Świętami a Sylwestrem! 🎄☕";
+let cardBg = isNight ? "rgba(15, 23, 42, 0.7)" : "rgba(255, 255, 255, 0.25)";
+let textColor = isNight ? "#e2e8f0" : "#0f172a";
+let titleColor = isNight ? "#38bdf8" : "#0284c7";
+
+const t = currentData.main.temp;
+
+// --- ETAP 1: ZJAWISKA ATMOSFERYCZNE (weatherObj.id) ---
+if (weatherObj.id >= 200 && weatherObj.id <= 232) {
+  mysl = "⚡ Pioruny pod koniec grudnia?! Stare przysłowie mówi: 'Gdy w grudniu grzmi, wiatrów dużo w roku brzmi', ale Matka Natura ewidentnie zalała płytę główną kawą! Zrób gorącą herbatę z imbirem i nie ruszaj się z bazy, bo burza między Świętami a Sylwestrem to gruby błąd w symulacji! ⛈️🍵";
+  cardBg = "linear-gradient(135deg, rgba(124, 58, 237, 0.5), rgba(76, 29, 149, 0.7))";
+  textColor = "#ffffff";
+  titleColor = "#c084fc";
+} else if (weatherObj.id >= 500 && weatherObj.id <= 531) {
+  mysl = "🌧️ Deszcz pod koniec grudnia zamiast białej kołdry! Święta w pełni, Sylwester na horyzoncie, a za oknem mokry asfalt, roztopy i parasole wywijane na lewą stronę. Wskakuj pod koc, wrzuć gorącą pizzę na talerz i olej ten szary prysznic za szybą! 🌧️🍕🛋️";
+  cardBg = "linear-gradient(135deg, rgba(59, 130, 246, 0.5), rgba(29, 78, 216, 0.7))";
+  textColor = "#ffffff";
+  titleColor = "#60a5fa";
+} else if (weatherObj.id >= 600 && weatherObj.id <= 622) {
+  mysl = "❄️ Pełnoprawny zimowy pakiet na sam koniec roku! Śnieg sypie jak na świątecznej pocztówce, drogowcy znowu walczą z żywiołem, a na podjazdach liczy się zimna krew. Odśnieżamy, czy zapadamy w sen aż do Sylwestra? ⛄🚗";
+  cardBg = "linear-gradient(135deg, rgba(224, 242, 254, 0.7), rgba(125, 211, 252, 0.8))";
+  textColor = "#0f172a";
+  titleColor = "#0284c7";
+} else if (weatherObj.id === 800 && isNight) {
+  mysl = "🌙 Kryształowe, czyste niebo w grudniową noc! Przy bezchmurnej pogodzie mróz momentalnie chwyta przy gruncie, więc rano szyby w aucie będą twarde jak szkło! Wrzucaj grube skarpety i szykuj porządną skrobaczkę na świt! 🌌🥶✨";
+  cardBg = "linear-gradient(135deg, rgba(15, 23, 42, 0.7), rgba(2, 6, 23, 0.9))";
+  textColor = "#ffffff";
+  titleColor = "#38bdf8";
+} else if (weatherObj.id === 800 && !isNight) {
+  mysl = "☀️ Słońce pod koniec grudnia?! Rób zdjęcie na pamiątkę, bo przed szesnastą znowu wyłączą światło w całej Polsce! Łap darmową witaminę D, zanim wrócą chmury – takie okienko pogodowe między Świętami a Nowym Rokiem to czyste złoto! 🎄😎🚶‍♂️";
+  cardBg = "linear-gradient(135deg, rgba(253, 224, 71, 0.6), rgba(234, 179, 8, 0.7))";
+  textColor = "#1e293b";
+  titleColor = "#0f172a";
+
+// --- ETAP 2: DRABINKA TEMPERATUR (currentData.main.temp) ---
+} else if (t > 30) {
+  mysl = "🔥 Halo, centrala?! Ktoś podmienił końcówkę grudnia na środek Sahary! Zamiast zimowego mrozu mamy temperaturę jak przy rozgrzanym piecu na 340 stopni! Szukajmy lodu i cienia – Matrix oficjalnie wgrał lipiec między Świętami a Sylwestrem! 🥵🧊🌴";
+  cardBg = "linear-gradient(135deg, rgba(239, 68, 68, 0.5), rgba(185, 28, 28, 0.7))";
+  textColor = "#ffffff";
+  titleColor = "#fca5a5";
+} else if (t >= 20 && t <= 30) {
+  let timeGreeting = isNight
+    ? "Tropikalny wieczór pod koniec grudnia – Mikołaj po robocie na bank zamienił sanie na kabriolet i sączy zimne drinki!"
+    : "Dwadzieścia stopni między Świętami a Sylwestrem?! Matka Natura zgubiła kartki w kalendarzu – spacer w samej bluzie zamiast w puchówce!";
+  mysl = `😎 Pełen luksus! ${timeGreeting} Bierzemy w ciemno tę świąteczno-noworoczną anomalię! 🎄☀️`;
+  cardBg = isNight ? "rgba(15, 23, 42, 0.65)" : "rgba(255, 255, 255, 0.3)";
+  textColor = isNight ? "#e2e8f0" : "#0f172a";
+  titleColor = isNight ? "#38bdf8" : "#0284c7";
+} else if (t >= 10 && t < 20) {
+  let timeGreeting = isNight
+    ? "Wyjątkowo łagodny wieczór jak na końcówkę grudnia. Zero trzaskającego mrozu – w sam raz na spokojny reset z dobrą nutą w tle."
+    : "Ponad dziesięć stopni na finisz roku! Przysłowie straszy 'Grudzień z ciepłem, styczeń z piekłem', ale póki co na świąteczny spacer albo powrót z trasy lecisz bez skrobania szyb.";
+  mysl = `🌤️ ${timeGreeting} Trzymamy równe tempo i na luzie domykamy ten rok! 🥐☕`;
+  cardBg = isNight ? "rgba(15, 23, 42, 0.7)" : "rgba(255, 255, 255, 0.25)";
+  textColor = isNight ? "#e2e8f0" : "#0f172a";
+  titleColor = isNight ? "#38bdf8" : "#0284c7";
+} else if (t >= 5 && t < 10) {
+  let timeGreeting = isNight
+    ? "Wilgotny, chłodny wieczór pod koniec grudnia – odwilż robi swoje, ciemno za oknem, a wiatr lubi nieźle przewiać!"
+    : "Grudniowa odwilż na plusie! Śnieg znika w oczach, robi się rześko i mokro, a chłodny wiatr bez litości szczypie w uszy.";
+  mysl = `🧣 ${timeGreeting} Zapinaj kurtkę po samą szyję, bierz kawę na wynos i uważaj na mokrym asfalcie! ☕🧤`;
+  cardBg = isNight ? "rgba(15, 23, 42, 0.75)" : "rgba(226, 232, 240, 0.35)";
+  textColor = isNight ? "#e2e8f0" : "#0f172a";
+  titleColor = isNight ? "#fbbf24" : "#b45309";
+} else if (t >= 1 && t < 5) {
+  mysl = "🥶 Otwarta lodówka za oknem! Najbardziej zdradliwy przedział na koniec grudnia – w dzień roztopy i błoto, a po zmroku wszystko na mostach i wiaduktach potrafi momentalnie przymarznąć. Ubieraj się na cebulę i nie ruszaj bez termosu! 🧤🧅☕";
+  cardBg = "linear-gradient(135deg, rgba(14, 116, 144, 0.5), rgba(15, 23, 42, 0.85))";
+  textColor = "#ffffff";
+  titleColor = "#67e8f9";
+} else if (t > -11 && t < 1) {
+  let frostGreeting = isNight
+    ? "Słupek rtęci leci pod kreskę! Wilgoć na asfalcie w minutę zamienia się w czarny lód – rano skrobaczka w dłoń i pełne skupienie za kółkiem!"
+    : "Prawdziwy grudniowy mróz szczypie w nos! Ziemia ścięta na kamień, widać własny oddech – zima na finisz roku pokazuje pazur.";
+  mysl = `❄️ ${frostGreeting} Odkręcaj grzejniki, wjeżdża gorąca herbata z maliną i noga z gazu na trasie! 🚗🧊🥶`;
+  cardBg = "linear-gradient(135deg, rgba(30, 58, 138, 0.7), rgba(15, 23, 42, 0.9))";
+  textColor = "#ffffff";
+  titleColor = "#38bdf8";
+} else if (t <= -11) {
+  mysl = "🥶 Arktyczny mróz poniżej -11°C! To już nie świąteczna bajka, tylko zamrażarka na pełnych obrotach – nawet zimowy płyn do spryskiwaczy prosi o litość! Odpalaj ogrzewanie (byle w tanich godzinach G13!), barykaduj się pod kołdrą i chroń akumulator przed porankiem! 🧊❄️🛌";
+  cardBg = "linear-gradient(135deg, rgba(15, 23, 42, 0.95), rgba(2, 6, 23, 0.98))";
+  textColor = "#ffffff";
+  titleColor = "#a5f3fc";
+}
+  
+  
 
   // --- APLIKACJA STYLÓW I TEKSTU DO ELEMENTÓW STRONY ---
   if (widget) {
