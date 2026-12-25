@@ -108,15 +108,30 @@ font-size: 3em;
   
 
 .glass-panel.alert-theme {
-  background: linear-gradient(rgba(10, 15, 25, 0.35), rgba(10, 15, 25, 0.45)), url('./tlo-kierowcy.jpg');
+  /* 1. Zamiast 0.35–0.45 tylko lekka przezroczysta mgiełka pod czytelność */
+  background:
+    linear-gradient(rgba(10, 15, 25, 0.10), rgba(10, 15, 25, 0.18)),
+    url('./tlo-kierowcy.jpg');
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
-  border: 8px solid rgba(252, 165, 165, 0.55);
+
+  /* 2. Cieńsza, ale mocniejsza i świecąca ramka ostrzegawcza */
+  border: 2px solid rgba(252, 165, 165, 0.8);
   border-radius: 20px;
+  box-shadow:
+    0 0 18px rgba(252, 165, 165, 0.35),   /* zewnętrzna poświata alertu */
+    inset 0 1px 0 rgba(255, 255, 255, 0.35); /* szklany połysk u góry */
+
   padding: 16px;
   box-sizing: border-box;
+
+  /* 3. Wjazd karty + płynne pulsowanie neonu */
+  animation:
+    slideUp 0.5s ease-out forwards,
+    neonPulse 3s ease-in-out 0.5s infinite;
 }
+
   
   
 
